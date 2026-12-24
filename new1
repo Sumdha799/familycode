@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<!-- saved from url=(1517)https://app-uai3066694-llm-prd-s3-backendlb.s3.amazonaws.com/users/503425201/regular-1796984433644-ch43bmr9x4bij/5b3a2c8d-38e0-4e25-8754-7e8e8fadb82d/generated_5b3a2c8d.html?AWSAccessKeyId=ASIA3JTVG6SQVI62A3HW&Signature=lP34NKmaHMuCyR%2Fi2iov1cESlPc%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEAkaCXVzLWVhc3QtMSJHMEUCIQCU95ni1Q3O9KVrOecTAODIr7KFgjDvg8YREd552H6RVQIgJU2ZJKAhoHuFKYNRWkcv6BXYUgzi7aP7%2FmJPKJiFYXUq0QQI0v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw3NzY1NjExNjEzNzciDKPbFBmCIPbF%2FOsw7yqlBGa9F27OMLrM%2Bl6zMxOHJpKbsZEIVp58aDDz%2BLT73x9ya7tOk3aYMDBGJvyTsPZz2iGsNGWblqSLZ0UWaECiPIqQ%2FN%2FEne8ZaI3uE4o%2BrUNKmqs%2BB9yn9uXuWJbrLeYOTCKUc00HRQmoqsFidOduYxQt92KF%2FAWbWZpQAwABDS5HzkIHUg5gmEyFt%2FR5mIGun0PfqDp2Os1b1byvwVHobEIVo%2BrbMgZE2OgI5eJJ4MLaEQEdd%2Bs9NmO6tlaSZgBA1QesSnwX5LW3lDfQDfaHDRr%2BYHnPTSCdUjapA3wrP6HrgHnwIx3TbkbI8fKLYVjHKRfhFTd%2Bl9JK%2BYnFCnOe%2BSrRII4da15FMlU%2BrJpVQwOsDs9oteZgDYMFrgPpoDpby784a9ZoxHyNWAMWE6h2K31thQnXWOnqi8W9PhE431Fuc2%2FkLyFWamVojxoCKSmW2ZTEghbNhPgCrPRW0i09rjtYhdk9kYkUe%2FO65R1FBleOYbNHFSj7Bof3Fa12XJ%2BaB%2FrsSW1YGtAatmQ6ZoGpuCBVuljyoHBSgugi19qmC9YB%2FKvWtmwZCQlMSPeOnDkLmglDtjiMyC9cQOLPM%2B4Th8ZAlOPIseANspbbuYkrQ%2BUkSGWNlFD3LeJvegSXAqB2ZV0SqyHl52fdwEO5aPJ6Hq2WUnEOhk2gJVHGo8kdClbxpIPBSKO3WdjsANx07qGPfmPwPc4yGW%2BOuaRTRsPCr6mdOiNkbjD9u5XZBjqXAVIbeg6fypgM6ranavPfmPoZy3ja9ZrYmZ7SmfLTragX1l%2B4jHnZQogZit4Aqu2Ge78GDvuzrgpiJYGPKCHs%2Fh2PimkkFAI4TFYf4g%2BUUcTw32YGyGGjR3JqrO067MOBu%2FsLcCJ676%2Fq636PKbIaJyajgZ8UcSeufCz%2B1iZjj5TqR9v4cLI2mSyv5bSPEYrueOJZKLiidX0%3D&Expires=1797620702 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Code Suggestion Tool</title>
+<style>
+:root{--g:#005438;--g2:#0a7a52;--g3:#bfe6d4;--ink:#1d2b26;--mut:#66756f;--line:#d7e0dc;--bg:#f3f6f5;--red:#c0392b;--amb:#b7791f}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 "Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(90deg,var(--g),var(--g2));color:#fff;padding:18px 28px}
+header h1{margin:0;font-size:21px;font-weight:600}
+header p{margin:4px 0 0;opacity:.88;font-size:13px}
+main{max-width:1500px;margin:0 auto;padding:18px 24px 60px}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;box-shadow:0 1px 2px rgba(0,0,0,.04);margin-bottom:16px}
+.grid .card{margin-bottom:0}
+.card h2{margin:0 0 6px;font-size:15px;color:var(--g)}
+.sub{font-size:12.5px;color:var(--mut);margin-bottom:8px}
+.sub.rev{color:var(--red);font-weight:600;margin:2px 0 0}
+.drop{display:block;border:2px dashed var(--g3);border-radius:10px;padding:20px 12px;text-align:center;cursor:pointer;background:#f8fcfa;color:var(--ink);transition:.15s}
+.drop:hover,.drop.over{background:#eaf7f0;border-color:var(--g2)}
+.drop input{display:none}
+.drop small{display:block;color:var(--mut);margin-top:4px}
+.status{margin-top:10px;font-size:12.5px;color:var(--mut);word-break:break-word}
+.status.ok{color:#0b5b34}.status.err{color:var(--red)}.status.busy{color:var(--amb)}
+.bar{height:5px;background:#e6eeea;border-radius:4px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--g2);transition:width .2s}
+.btn{border:0;background:var(--g);color:#fff;border-radius:7px;padding:8px 14px;font-size:13px;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--g2)}
+.btn.alt{background:#fff;color:var(--g);border:1px solid var(--g)}
+.btn.alt:hover{background:#eaf7f0}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.settings{display:flex;flex-wrap:wrap;gap:18px;align-items:center;font-size:13px;padding:12px 18px}
+.settings label{display:flex;gap:6px;align-items:center}
+.settings input[type=text],.settings select{padding:5px 8px;border:1px solid var(--line);border-radius:6px;font-family:inherit}
+.err{background:#fdecea;border:1px solid #f1b0a9;color:#8e2b20;border-radius:8px;padding:10px 14px;margin-bottom:14px;display:none;word-break:break-word}
+.hint{padding:26px;text-align:center;color:var(--mut);background:#fff;border:1px dashed var(--line);border-radius:10px}
+.rhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.rhead h2{margin:0}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.tile{background:#f5faf7;border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:120px}
+.tile b{display:block;font-size:20px;color:var(--g)}
+.tile span{font-size:12px;color:var(--mut)}
+.rvsum{font-size:12.5px;color:var(--mut);margin:0 0 10px}
+.bulk{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px;padding:8px 12px;background:#f1fbf5;border:1px solid #8fd1ac;border-radius:8px;font-size:12.5px}
+.bulk label{display:flex;gap:5px;align-items:center}
+.bulk #bulkInfo{color:var(--mut)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:16px;padding:4px 12px;font-size:12.5px;font-family:inherit;cursor:pointer}
+.chip.on{background:var(--g);color:#fff;border-color:var(--g)}
+.chip span{opacity:.8;margin-left:3px}
+.tools input[type=search]{margin-left:auto;padding:6px 10px;border:1px solid var(--line);border-radius:6px;min-width:220px;font-family:inherit}
+.twrap{overflow:auto;max-height:70vh;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:12.8px}
+th{position:sticky;top:0;background:var(--g);color:#fff;text-align:left;padding:8px 10px;white-space:nowrap;z-index:1}
+td{padding:7px 10px;border-bottom:1px solid #edf1ef;vertical-align:top}
+tr[data-k]{cursor:pointer}
+tr[data-k]:hover td{background:#f4faf7}
+tr.sel td{background:#e6f4ec!important}
+tr.ap td{background:#f3fbf6}
+tr.rj td{background:#fff6f5}
+td.n{color:var(--mut)}
+td.mono{font-family:Consolas,monospace}
+td.why{max-width:320px;color:#41514a;font-size:12px}
+.pill{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12.5px}
+.pill.high{background:#c6efce;color:#0b5b34}
+.pill.med{background:#ffeb9c;color:#7a5a00}
+.pill.none{background:#ffc7ce;color:#8e2b20}
+.cbar{height:6px;background:#e6eeea;border-radius:4px;width:80px;margin-bottom:3px;overflow:hidden}
+.cbar i{display:block;height:100%}
+.cbar i.high{background:#2e9e63}.cbar i.med{background:#e0a800}.cbar i.none{background:#d9534f}
+.more{text-align:center;margin-top:10px}
+.rv-cell{white-space:normal;min-width:190px}
+.rv-lbl{font-size:12px;color:var(--mut);margin-bottom:4px}
+.rv-ok{font-weight:700;color:#0b5b34}
+.rv-btn{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 10px;font-size:12px;font-family:inherit;cursor:pointer;margin-right:4px}
+.rv-btn.ap.on{background:#c6efce;color:#0b5b34;border-color:#2e9e63;font-weight:600}
+.rv-btn.rj.on{background:#ffc7ce;color:#8e2b20;border-color:#d9534f;font-weight:600}
+.rv-man{display:block;margin-top:5px;width:160px;padding:4px 7px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:12.5px;text-transform:uppercase}
+.rv-man.bad{border-color:var(--red);background:#fff5f4}
+.tabs{display:flex;gap:6px;margin:6px 0 12px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 12px;font-size:12.5px;font-family:inherit;cursor:pointer;color:var(--ink)}
+.tab.on{background:var(--g);color:#fff;border-color:var(--g)}
+.mrow{display:grid;grid-template-columns:22px 130px 1fr 70px;gap:8px;align-items:center;margin-bottom:8px}
+.mrow .mn{color:var(--mut);font-size:12px;text-align:center}
+.mrow input{padding:7px 9px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:13px;min-width:0;width:100%}
+.mrow input:focus{outline:2px solid var(--g3);border-color:var(--g2)}
+.m-grp{text-transform:uppercase}
+.mbtns{display:flex;gap:8px;margin-top:4px}
+.help ul{margin:6px 0 0;padding-left:20px;font-size:13px}
+.help li{margin-bottom:4px}
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.3);display:none;z-index:20}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:470px;max-width:100%;background:#fff;box-shadow:-4px 0 18px rgba(0,0,0,.2);transform:translateX(105%);transition:transform .2s;z-index:21;overflow:auto;padding:18px}
+#drawer.open{transform:none}
+#drawer h3{margin:0 0 10px;color:var(--g)}
+.dclose{position:absolute;top:10px;right:14px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--mut)}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #edf1ef;font-size:13px}
+.kv span{color:var(--mut)}
+.sg{border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:12px}
+.sg .why{font-size:12.5px;color:#41514a;margin:4px 0}
+.ev{font-size:12px;border-top:1px dashed #e1e8e4;padding:4px 0;color:#41514a}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.mrow{grid-template-columns:22px 90px 1fr 60px}.tools input[type=search]{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Family Code Suggestion Tool</h1>
+  <p>Learns from historical data and suggests Family Codes by part description. Everything runs in your browser; no data is uploaded anywhere.</p>
+</header>
+<main>
+  <div class="topbar"><button class="btn alt" id="btnReset" type="button">↻ Refresh tool</button></div>
+  <div class="err" id="gerr" style="display: none;"></div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>1. Historical data</h2>
+      <div class="sub">Needs the columns <b>Description</b> and <b>Family Code</b> in row 1 (Part Number, Family Code Description, Part Category and Part Designation are used if present). .xlsx or .csv. The data is cleaned automatically before training.</div>
+      <label class="drop" id="drop-hist">
+        <input type="file" id="file-hist" accept=".xlsx,.xlsm,.csv,.txt,.tsv">
+        <b>Click to browse</b> or drop the historical data file here
+        <small>e.g. Sample Historical data.xlsx</small>
+      </label>
+      <div class="status ok" id="st-hist">✔ 1,47,423 history rows learned (151 family codes); 358 rows without a Family Code ignored. Data cleaning: 365 descriptions cleaned, 28,024 duplicate rows removed</div>
+      <div class="bar"><i id="bar-hist" style="width: 100%;"></i></div>
+    </div>
+
+    <div class="card">
+      <h2>2. Materials needing a Family Code</h2>
+      <div class="tabs">
+        <button type="button" class="tab on" id="tab-file" data-m="file">Upload file</button>
+        <button type="button" class="tab" id="tab-manual" data-m="manual">Type manually (up to 5)</button>
+      </div>
+      <div id="mode-file">
+        <div class="sub">Needs a <b>Material description</b> column in row 1 (Material, Family Code and Material pricing grp are used if present). .xlsx or .csv.</div>
+        <label class="drop" id="drop-in">
+          <input type="file" id="file-in" accept=".xlsx,.xlsm,.csv,.txt,.tsv">
+          <b>Click to browse</b> or drop the AssignFamilyCode file here
+          <small>e.g. AssignFamilyCode.xlsx</small>
+        </label>
+      </div>
+      <div id="mode-manual" style="display:none">
+        <div class="sub">Enter the part description (required). The part number is optional and is not used for matching. MPG decides HDW1 / HDW2.</div>
+        <div class="mrow"><span class="mn">1</span><input type="text" class="m-mat" placeholder="Part number"><input type="text" class="m-desc" placeholder="Part description"><input type="text" class="m-grp" placeholder="MPG" maxlength="10"></div>
+        <div class="mrow"><span class="mn">2</span><input type="text" class="m-mat" placeholder="Part number"><input type="text" class="m-desc" placeholder="Part description"><input type="text" class="m-grp" placeholder="MPG" maxlength="10"></div>
+        <div class="mrow"><span class="mn">3</span><input type="text" class="m-mat" placeholder="Part number"><input type="text" class="m-desc" placeholder="Part description"><input type="text" class="m-grp" placeholder="MPG" maxlength="10"></div>
+        <div class="mrow"><span class="mn">4</span><input type="text" class="m-mat" placeholder="Part number"><input type="text" class="m-desc" placeholder="Part description"><input type="text" class="m-grp" placeholder="MPG" maxlength="10"></div>
+        <div class="mrow"><span class="mn">5</span><input type="text" class="m-mat" placeholder="Part number"><input type="text" class="m-desc" placeholder="Part description"><input type="text" class="m-grp" placeholder="MPG" maxlength="10"></div>
+        <div class="mbtns">
+          <button type="button" class="btn" id="btnManual">Get suggestions</button>
+          <button type="button" class="btn alt" id="btnManualClear">Clear boxes</button>
+        </div>
+      </div>
+      <div class="status ok" id="st-in">✔ 1,75,805 materials loaded</div>
+      <div class="bar"><i id="bar-in" style="width: 100%;"></i></div>
+    </div>
+  </div>
+
+  <div class="card settings">
+    <label><input type="checkbox" id="reSuggest"> Also suggest for rows that already have a Family Code</label>
+    <label>Default MPG (used when a row has none) <input type="text" id="defMpg" placeholder="e.g. MB" size="6" maxlength="10" style="text-transform:uppercase"></label>
+    <label>Export: fill blank Family Code for unreviewed rows at or above
+      <select id="fillMin"><option value="0">Do not fill</option><option value="80">80%</option><option value="70">70%</option><option value="50">50%</option></select>
+    </label>
+  </div>
+
+  <div class="hint" id="hint" style="display: none;">Generating suggestions ...</div>
+
+  <section class="card" id="res" style="display: block;">
+    <div class="rhead"><h2>3. Suggestions</h2><button class="btn" id="btnExport" type="button">Export CSV</button></div>
+    <div class="tiles" id="tiles"><div class="tile"><b>175805</b><span>Materials</span></div><div class="tile"><b>171603</b><span>High (80%+)</span></div><div class="tile"><b>4042</b><span>Review (30-79%)</span></div><div class="tile"><b>160</b><span>Need analyst's review</span></div><div class="tile"><b>1,47,423</b><span>History rows learned</span></div></div>
+    <div class="rvsum" id="rvsum">Analyst review: 0 approved (suggested), 0 approved (alternative), 1 manual (1 still need a typed code), 175804 pending.</div>
+    <div class="bulk" id="bulk">
+      <button class="btn" id="btnAcceptAll" type="button">✓ Approve all high-confidence (80%+) (111348)</button>
+      <label><input type="checkbox" id="skipSplit" checked=""> Skip matches where history is split between codes</label>
+      <button class="btn alt" id="btnUndoBulk" type="button" disabled="">Undo bulk approve</button>
+      <span id="bulkInfo"></span>
+    </div>
+    <div class="tools">
+      <button class="chip on" data-f="all" type="button">All <span id="cnt-all">175805</span></button>
+      <button class="chip" data-f="high" type="button">High (80%+) <span id="cnt-high">171603</span></button>
+      <button class="chip" data-f="med" type="button">Review (30-79%) <span id="cnt-med">4042</span></button>
+      <button class="chip" data-f="none" type="button">Need analyst's review <span id="cnt-none">160</span></button>
+      <input type="search" id="q" placeholder="Search material, description or code">
+    </div>
+    <div class="twrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th><th>Material</th><th>Description</th><th>MPG</th><th>Current Family Code</th>
+            <th>Suggested Family Code</th><th>Review</th><th>Confidence</th><th>Basis</th><th>Alternative 2</th><th>Alternative 3</th>
+            <th>Part Designation</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"><tr data-k="0"><td class="n">1</td><td class="mono">A0030674</td><td>- CONDITION PARTICULIERE 1: FOURNITURE C</td><td>MB</td><td>BRG1</td><td><span class="pill high">BRG1</span><div class="sub">Bearings</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="0">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="0">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="1"><td class="n">2</td><td class="mono">A0059057</td><td>- DESIGNATION: TUYAUTERIE D'ARRIVEE D'HU</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="1">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="1">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="2"><td class="n">3</td><td class="mono">A0059059</td><td>- DESIGNATION: TUYAUTERIE D'ARRIVEE D'HU</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="2">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="2">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="3"><td class="n">4</td><td class="mono">A0059061</td><td>- DESIGNATION: TUYAUTERIE D'ARRIVEE D'HU</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="3">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="3">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="4"><td class="n">5</td><td class="mono">A0059063</td><td>- DESIGNATION: TUYAUTERIE DEPART HUILE C</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="4">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="4">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="5"><td class="n">6</td><td class="mono">HT19002203P0030</td><td>INSULATION BUSH</td><td>MB</td><td>BRG1</td><td><span class="pill med">FAB1</span><div class="sub">Fabricated items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="5">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="5">✕ Reject</button></td><td><div class="cbar"><i class="med" style="width:43%"></i></div><b>43%</b></td><td class="why">Exact description match in history (3 of 7 matching parts) - history also has other codes for this match</td><td>GSK1 (29%)</td><td>BRG1 (14%)</td><td>Flow</td></tr><tr data-k="6"><td class="n">7</td><td class="mono">HT19002203P0018</td><td>PAWL</td><td>MB</td><td>MCH1</td><td><span class="pill high">MEH1</span><div class="sub">Any Mechanical Item that doesn’t fit ano</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="6">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="6">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:80%"></i></div><b>80%</b></td><td class="why">Exact description match in history (5 of 7 matching parts) - history also has other codes for this match</td><td>MCH1 (14%)</td><td>HDW1 (14%)</td><td>Flow</td></tr><tr data-k="7"><td class="n">8</td><td class="mono">HT19002203P0026</td><td>PRIMARY PAWL PIN</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="7">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="7">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="8"><td class="n">9</td><td class="mono">HT19002203P0025</td><td>PRIMARY PAWL</td><td>MB</td><td>MCH1</td><td><span class="pill med">MCH1</span><div class="sub">Machined items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="8">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="8">✕ Reject</button></td><td><div class="cbar"><i class="med" style="width:33%"></i></div><b>33%</b></td><td class="why">Exact description match in history (1 of 3 matching parts) - history also has other codes for this match</td><td>ELC1 (33%)</td><td>HDW1 (33%)</td><td>Flow</td></tr><tr data-k="9"><td class="n">10</td><td class="mono">HT19002203P0011</td><td>PRIMARY RATCHET RING</td><td>MB</td><td>MCH1</td><td><span class="pill high">MCH1</span><div class="sub">Machined items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="9">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="9">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:80%"></i></div><b>80%</b></td><td class="why">Exact description match in history (1 of 2 matching parts) - history also has other codes for this match</td><td>GSK1 (80%)</td><td></td><td>Flow</td></tr><tr data-k="10"><td class="n">11</td><td class="mono">HT19002203P0060</td><td>WASHER</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="10">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="10">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:95%"></i></div><b>95%</b></td><td class="why">Exact description match in history (332 of 338 matching parts) - history also has other codes for this match [MPG MB → HDW1]</td><td>MCH2 (1%)</td><td>BRG1 (0%)</td><td>Flow</td></tr><tr data-k="11"><td class="n">12</td><td class="mono">HT19002203P0059</td><td>HEX HEAD BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="11">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="11">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (18 of 18 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="12"><td class="n">13</td><td class="mono">122-3278P0001</td><td>INSULATED DOWEL ASSEMBLY</td><td>MB</td><td>FAB1</td><td><span class="pill high">FAB1</span><div class="sub">Fabricated items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="12">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="12">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="13"><td class="n">14</td><td class="mono">122-3279P0001</td><td>INSULATED DOWEL ASSEMBLY</td><td>MB</td><td>FAB1</td><td><span class="pill high">FAB1</span><div class="sub">Fabricated items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="13">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="13">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="14"><td class="n">15</td><td class="mono">HT19002203P0028</td><td>PRIMARY PAWL SPRING</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="14">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="14">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (4 of 4 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="15"><td class="n">16</td><td class="mono">HT19002203P0027</td><td>PRIMARY PAWL STOP PIN</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="15">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="15">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="16"><td class="n">17</td><td class="mono">HT19002203P0012</td><td>SECONDARY RATCHET RING</td><td>MB</td><td>MCH1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="16">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="16">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:80%"></i></div><b>80%</b></td><td class="why">Exact description match in history (2 of 3 matching parts) - history also has other codes for this match</td><td>MCH1 (33%)</td><td></td><td>Flow</td></tr><tr data-k="17"><td class="n">18</td><td class="mono">HT19002203P0043</td><td>SOCKET CAP SCREW</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="17">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="17">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="18"><td class="n">19</td><td class="mono">HT19002203P0042</td><td>SOCKET CAP SCREW</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="18">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="18">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="19"><td class="n">20</td><td class="mono">HTGD023834P0161</td><td>SEALING STRIP RD5P</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="19">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="19">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:95%"></i></div><b>95%</b></td><td class="why">Exact description match in history (23 of 24 matching parts) - history also has other codes for this match</td><td>GSK2 (4%)</td><td></td><td>Flow</td></tr><tr data-k="20"><td class="n">21</td><td class="mono">HTGD023834P0163</td><td>SEALING STRIP RD5P</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="20">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="20">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:95%"></i></div><b>95%</b></td><td class="why">Exact description match in history (23 of 24 matching parts) - history also has other codes for this match</td><td>GSK2 (4%)</td><td></td><td>Flow</td></tr><tr data-k="21"><td class="n">22</td><td class="mono">A0039616</td><td>DOIGT DE GANT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="21">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="21">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="22"><td class="n">23</td><td class="mono">303T1573P0001</td><td>SHOREHAM COMPACT FLASH CARD</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="22">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="22">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="23"><td class="n">24</td><td class="mono">120-9258P0001</td><td>SHUT-OFF VALVE ALZ4 PD</td><td>MB</td><td>VLV1</td><td><span class="pill high">VLV1</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="23">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="23">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="24"><td class="n">25</td><td class="mono">A0037124</td><td>VERIN VANNE OPSR BP DN 400</td><td>MB</td><td>VLP1</td><td><span class="pill high">VLP1</span><div class="sub">Valve parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="24">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="24">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="25"><td class="n">26</td><td class="mono">KW21007152P0001</td><td>EARTHING RESISTOR</td><td>MB</td><td>ELC1</td><td><span class="pill med">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="25">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="25">✕ Reject</button></td><td><div class="cbar"><i class="med" style="width:33%"></i></div><b>33%</b></td><td class="why">Exact description match in history (1 of 3 matching parts) - history also has other codes for this match</td><td>ELC2 (33%)</td><td>INS2 (33%)</td><td>Flow</td></tr><tr data-k="26"><td class="n">27</td><td class="mono">KW21008118P0001</td><td>KIT GREASE SILIC+PTFE TUBE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="26">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="26">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:80%"></i></div><b>80%</b></td><td class="why">Exact description match in history (1 of 2 matching parts) - history also has other codes for this match</td><td>PIP2 (80%)</td><td></td><td>Flow</td></tr><tr data-k="27"><td class="n">28</td><td class="mono">KW21007180R0001</td><td>PLUG / REDUCER / STEM / PIN</td><td>MB</td><td>VLP1</td><td><span class="pill high">VLP1</span><div class="sub">Valve parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="27">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="27">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="28"><td class="n">29</td><td class="mono">KW21008531P0001</td><td>SET OF GASKETS</td><td>MB</td><td>GSK2</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="28">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="28">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:80%"></i></div><b>80%</b></td><td class="why">Exact description match in history (65 of 103 matching parts) - history also has other codes for this match</td><td>GSK1 (34%)</td><td>BOP2 (3%)</td><td>Flow</td></tr><tr data-k="29"><td class="n">30</td><td class="mono">KW21008363P0001</td><td>TANGUARD 2016 NET 213</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="29">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="29">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="30"><td class="n">31</td><td class="mono">KW21007546P0001</td><td>THYRISTOR</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="30">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="30">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:95%"></i></div><b>95%</b></td><td class="why">Exact description match in history (23 of 24 matching parts) - history also has other codes for this match</td><td>ELC1 (4%)</td><td></td><td>Flow</td></tr><tr data-k="31"><td class="n">32</td><td class="mono">KW21008389P0001</td><td>WATCH FOR CIRCUIT BREAKER</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="31">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="31">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="32"><td class="n">33</td><td class="mono">2Z21253116</td><td>"BELLEVILLE" WASHER</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="32">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="32">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (7 of 7 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="33"><td class="n">34</td><td class="mono">2Z21253116</td><td>"BELLEVILLE" WASHER</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="33">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="33">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (7 of 7 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="34"><td class="n">35</td><td class="mono">U473X000BS117</td><td>"O" RING (VITON)</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="34">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="34">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:80%"></i></div><b>80%</b></td><td class="why">Exact description match in history (2 of 4 matching parts) - history also has other codes for this match</td><td>GSK1 (25%)</td><td>BOP2 (25%)</td><td>Flow</td></tr><tr data-k="35"><td class="n">36</td><td class="mono">136T3074P0001</td><td>"SUPERBOLT" SPECIAL NUT SH-M48x5/W-spc</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="35">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="35">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="36"><td class="n">37</td><td class="mono">D39402532000</td><td>"U" FIXATING FLANGE</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="36">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="36">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="37"><td class="n">38</td><td class="mono">HTCT462099P0001</td><td>(DE)Schluß-Schfl. KLE21</td><td>MB</td><td>VANE</td><td><span class="pill high">VANE</span><div class="sub">Compressor Vane</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="37">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="37">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="38"><td class="n">39</td><td class="mono">HTCT462099P0002</td><td>(DE)Schluß-Schfl. KLE21</td><td>MB</td><td>VANE</td><td><span class="pill high">VANE</span><div class="sub">Compressor Vane</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="38">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="38">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="39"><td class="n">40</td><td class="mono">HTCT462100P0001</td><td>(DE)Schluß-Schfl. KLE22</td><td>MB</td><td>VANE</td><td><span class="pill high">VANE</span><div class="sub">Compressor Vane</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="39">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="39">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="40"><td class="n">41</td><td class="mono">HTCT462100P0002</td><td>(DE)Schluß-Schfl. KLE22</td><td>MB</td><td>VANE</td><td><span class="pill high">VANE</span><div class="sub">Compressor Vane</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="40">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="40">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="41"><td class="n">42</td><td class="mono">HTCT220537P0006</td><td>(DE)SEV LINER END DICHTUNG</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="41">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="41">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="42"><td class="n">43</td><td class="mono">HTCT220537P0006</td><td>(DE)SEV LINER END DICHTUNG</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="42">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="42">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="43"><td class="n">44</td><td class="mono">GMD5777449R0006</td><td>(DE)STEUERL. Z.AUSBL.1-13E2</td><td>MB</td><td>HDW2</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="43">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="43">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="44"><td class="n">45</td><td class="mono">HTCT350366P0004</td><td>(DE)VD-Besch. GT11L Rh.1 80RV100</td><td>MB</td><td>S1B</td><td><span class="pill high">S1B</span><div class="sub">Turbine Blade stg 1</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="44">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="44">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="45"><td class="n">46</td><td class="mono">HTCT450818P0002</td><td>(DE)VD-Besch. GT11L Rh.2 80RV63</td><td>MB</td><td>S2B</td><td><span class="pill high">S2B</span><div class="sub">Turbine Blade stg 2</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="45">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="45">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="46"><td class="n">47</td><td class="mono">HTCT450818P0003</td><td>(DE)VD-Besch. GT11L Rh.3 80RV63</td><td>MB</td><td>S3B</td><td><span class="pill high">S3B</span><div class="sub">Turbine Blade stg 3</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="46">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="46">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="47"><td class="n">48</td><td class="mono">HTCT157574P0001</td><td>(DE)VD-Leitr. 22 KLE22</td><td>MB</td><td>VANE</td><td><span class="pill high">VANE</span><div class="sub">Compressor Vane</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="47">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="47">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="48"><td class="n">49</td><td class="mono">2Z18183310</td><td>(M) 50 X 4 .1F ADHESIVE 3C08B3C2 RUBBER</td><td>MB</td><td>HAZ2</td><td><span class="pill high">HAZ2</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="48">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="48">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="49"><td class="n">50</td><td class="mono">2Z18183310</td><td>(M) 50 X 4 .1F ADHESIVE 3C08B3C2 RUBBER</td><td>MB</td><td>HAZ2</td><td><span class="pill high">HAZ2</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="49">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="49">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="50"><td class="n">51</td><td class="mono">139T4615P0004</td><td>(N)2X(ST)CH-O 8X1,5 QMM</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="50">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="50">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="51"><td class="n">52</td><td class="mono">139T4615P0004</td><td>(N)2X(ST)CH-O 8X1,5 QMM</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="51">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="51">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="52"><td class="n">53</td><td class="mono">2Z25236111</td><td>.</td><td>MB</td><td>ELC1</td><td><span class="pill none">Need analyst's review</span></td><td class="rv-cell"><div class="rv-lbl">No suggestion. Type the family code:</div><input type="text" class="rv-man bad" data-man="52" list="codeList" placeholder="Type family code" value="" maxlength="20"></td><td></td><td class="why">No exact description or keyword match in history</td><td></td><td></td><td>Flow</td></tr><tr data-k="53"><td class="n">54</td><td class="mono">N265BP21</td><td>.25-20 UNC STL LOCKNUT - KB</td><td>MB</td><td>HDW2</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="53">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="53">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="54"><td class="n">55</td><td class="mono">HTCT434829P0089</td><td>|PUSH-IN FITT. QSYL-1/2-12</td><td>MB</td><td>PIP2</td><td><span class="pill high">PIP2</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="54">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="54">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="55"><td class="n">56</td><td class="mono">IS200WNPSH1A</td><td>+28 TO -28 POWER SUP</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="55">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="55">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="56"><td class="n">57</td><td class="mono">IS200WNPSH1A</td><td>+28 TO -28 POWER SUP</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="56">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="56">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="57"><td class="n">58</td><td class="mono">D753G80635P02</td><td>0,1 THICK. SHIM</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="57">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="57">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="58"><td class="n">59</td><td class="mono">DB3313825P01</td><td>0,1 THICKNESS SHIM</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="58">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="58">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="59"><td class="n">60</td><td class="mono">16544A02</td><td>0,25X20 T19/150 SER RET PLE TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="59">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="59">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="60"><td class="n">61</td><td class="mono">16544A02</td><td>0,25X20 T19/150 SER RET PLE TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="60">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="60">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="61"><td class="n">62</td><td class="mono">D753G80635P01</td><td>0,5 THICKNESS SHIM</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="61">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="61">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="62"><td class="n">63</td><td class="mono">DB3313825P02</td><td>0,5 THICKNESS SHIM</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="62">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="62">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="63"><td class="n">64</td><td class="mono">17177A01</td><td>0.023X25 MYLAR FILM MACHINE ROLL</td><td>MB</td><td>FAB1</td><td><span class="pill high">FAB1</span><div class="sub">Fabricated items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="63">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="63">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="64"><td class="n">65</td><td class="mono">17177A02</td><td>0.023X45 MYLAR FILM - PROD LEV:C</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="64">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="64">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="65"><td class="n">66</td><td class="mono">17173A02</td><td>0.025 X 40 TEDLAR FILM - use 2Z17173A02</td><td>MB</td><td>FLT1</td><td><span class="pill high">FLT1</span><div class="sub">Filters, air and fluid; air cleaners</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="65">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="65">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="66"><td class="n">67</td><td class="mono">2Z18521850</td><td>0.025X16 ADHESIVE KAPTON TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="66">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="66">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="67"><td class="n">68</td><td class="mono">2Z18521850</td><td>0.025X16 ADHESIVE KAPTON TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="67">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="67">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="68"><td class="n">69</td><td class="mono">2Z18521851</td><td>0.025X19 ADHESIVE KAPTON TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="68">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="68">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="69"><td class="n">70</td><td class="mono">2Z18521851</td><td>0.025X19 ADHESIVE KAPTON TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="69">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="69">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="70"><td class="n">71</td><td class="mono">17177B01</td><td>0.050X1250 MYLAR FILM</td><td>MB</td><td>FAB1</td><td><span class="pill high">FAB1</span><div class="sub">Fabricated items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="70">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="70">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="71"><td class="n">72</td><td class="mono">17177C01</td><td>0.125X1045 MYLAR FILM</td><td>MB</td><td>FAB1</td><td><span class="pill high">FAB1</span><div class="sub">Fabricated items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="71">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="71">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="72"><td class="n">73</td><td class="mono">GMN 590813P0126</td><td>0.125X610-PI FO 1</td><td>MB</td><td>MCH1</td><td><span class="pill high">MCH1</span><div class="sub">Machined items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="72">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="72">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="73"><td class="n">74</td><td class="mono">16544A50</td><td>0.13X15 T17 CLOTH RETR PLE TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="73">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="73">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="74"><td class="n">75</td><td class="mono">16544A50</td><td>0.13X15 T17 CLOTH RETR PLE TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="74">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="74">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="75"><td class="n">76</td><td class="mono">2Z16781136</td><td>0.13X25 SILIONNE TAPE NBF N72006</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="75">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="75">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="76"><td class="n">77</td><td class="mono">2Z16781136</td><td>0.13X25 SILIONNE TAPE NBF N72006</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="76">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="76">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="77"><td class="n">78</td><td class="mono">2Z17377450</td><td>0.15X20 EPOXY MICA 44793 TAPE (MSDS)</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="77">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="77">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="78"><td class="n">79</td><td class="mono">2Z17377450</td><td>0.15X20 EPOXY MICA 44793 TAPE (MSDS)</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="78">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="78">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="79"><td class="n">80</td><td class="mono">2Z17377454</td><td>0.19X40 PREPREG 368.30 TAPE</td><td>MB</td><td>HAZ1</td><td><span class="pill high">HAZ1</span><div class="sub">Hazardous Materials; Paints, Oils, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="79">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="79">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="80"><td class="n">81</td><td class="mono">HZN 450821P0602</td><td>0.20-HGW LEIT 2 – GGBE .008”x330x109.4</td><td>MB</td><td>GSK2</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="80">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="80">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="81"><td class="n">82</td><td class="mono">HZN 450821P0602</td><td>0.20-HGW LEIT 2 – GGBE .008”x330x109.4</td><td>MB</td><td>GSK2</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="81">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="81">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="82"><td class="n">83</td><td class="mono">R242_1321_236</td><td>0.5 INCH DIA DOWEL X 1.125 INCH LG</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="82">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="82">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="83"><td class="n">84</td><td class="mono">323A2396P68</td><td>0.5A FUSE FOR JPDD INSTRUMENT FAST ACTIN</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="83">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="83">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="84"><td class="n">85</td><td class="mono">GPS1BHAE</td><td>0.63-1A MANUAL MOTOR OVLD</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="84">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="84">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="85"><td class="n">86</td><td class="mono">22226A34</td><td>0.63T M16X2 LIFTING RING</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="85">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="85">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="86"><td class="n">87</td><td class="mono">139T4612P0001</td><td>001-120-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="86">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="86">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="87"><td class="n">88</td><td class="mono">139T4612P0047</td><td>001-500-CNHEPR</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="87">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="87">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="88"><td class="n">89</td><td class="mono">139T4612P0003</td><td>002- 2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="88">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="88">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="89"><td class="n">90</td><td class="mono">139T4612P0013</td><td>003- 2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="89">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="89">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="90"><td class="n">91</td><td class="mono">139T4612P0013</td><td>003- 2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="90">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="90">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="91"><td class="n">92</td><td class="mono">139T4612P0014</td><td>003-4-CNX LV POWER CABLE</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="91">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="91">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="92"><td class="n">93</td><td class="mono">139T4612P0025</td><td>004- 4-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="92">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="92">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="93"><td class="n">94</td><td class="mono">139T4612P0026</td><td>004- 6-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="93">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="93">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="94"><td class="n">95</td><td class="mono">303T0881P0001</td><td>02G- 2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="94">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="94">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="95"><td class="n">96</td><td class="mono">303T0881P0008</td><td>03G- 2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="95">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="95">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="96"><td class="n">97</td><td class="mono">139T4612P0028</td><td>04-2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="96">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="96">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="97"><td class="n">98</td><td class="mono">139T4612P0028</td><td>04-2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="97">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="97">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="98"><td class="n">99</td><td class="mono">07-2511-1030</td><td>07-2511-1330/21 LIMIT SWITCH</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="98">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="98">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="99"><td class="n">100</td><td class="mono">KWZ7019562P0190</td><td>07372</td><td>MB</td><td>RAW2</td><td><span class="pill high">RAW2</span><div class="sub">Raw Materials</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="99">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="99">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="100"><td class="n">101</td><td class="mono">139T4612P0030</td><td>08-2.5-CNX</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="100">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="100">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="101"><td class="n">102</td><td class="mono">HTGD476814P0002</td><td>0IND.PROXIMITY SWITCH</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="101">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="101">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="102"><td class="n">103</td><td class="mono">HTGD476814P0006</td><td>0IND.PROXIMITY SWITCH</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="102">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="102">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="103"><td class="n">104</td><td class="mono">HTGD130821P0033</td><td>0PIPE CLAMP 20 STAUFF</td><td>MB</td><td>HDW2</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="103">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="103">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="104"><td class="n">105</td><td class="mono">121-2597P0001</td><td>0-RING .208 ID X .070 MIN RBR</td><td>MB</td><td>PKG1</td><td><span class="pill high">PKG1</span><div class="sub">Steam Packing Rings</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="104">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="104">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="105"><td class="n">106</td><td class="mono">122-7926P0001</td><td>0-RING G50</td><td>MB</td><td>BOP2</td><td><span class="pill high">BOP2</span><div class="sub">Other Balance of Plant Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="105">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="105">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="106"><td class="n">107</td><td class="mono">DB4903912P02</td><td>1</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="106">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="106">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="107"><td class="n">108</td><td class="mono">D298/1059P02</td><td>1</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="107">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="107">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="108"><td class="n">109</td><td class="mono">R242/1321/153</td><td>1 " DIA X 2" LONG DOWEL</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="108">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="108">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="109"><td class="n">110</td><td class="mono">HTCZ454021R0011</td><td>1 1/2 INCH GLOBE VALVE</td><td>MB</td><td>VLP2</td><td><span class="pill high">VLP2</span><div class="sub">Valve parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="109">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="109">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="110"><td class="n">111</td><td class="mono">139T6567P0003</td><td>1 1/2” CONNECTOR</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="110">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="110">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="111"><td class="n">112</td><td class="mono">NC3BSF12/227</td><td>1 1/4" BSF CAP NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="111">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="111">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="112"><td class="n">113</td><td class="mono">NC3BSF/12</td><td>1 1/4" BSF CAP NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="112">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="112">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="113"><td class="n">114</td><td class="mono">NC3BSF/12/227</td><td>1 1/4" BSF CAP NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="113">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="113">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="114"><td class="n">115</td><td class="mono">IF0005A12</td><td>1 1/4" BSF NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="114">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="114">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="115"><td class="n">116</td><td class="mono">IF50011A10</td><td>1 1/4" BSF X 4" LG BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="115">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="115">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="116"><td class="n">117</td><td class="mono">IF50711A67</td><td>1 1/4" BSF X 6 1/2" LG STUD</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="116">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="116">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="117"><td class="n">118</td><td class="mono">R242/1321/152</td><td>1 1/4" DIA X 3" LONG DOWEL</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="117">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="117">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="118"><td class="n">119</td><td class="mono">D1100811/G13</td><td>1 1/4" DIA X 5" LG DOWEL</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="118">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="118">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="119"><td class="n">120</td><td class="mono">R200S4173_25</td><td>1 3/4 INCH BS FINE X6 5/8 LG HEX BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="119">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="119">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="120"><td class="n">121</td><td class="mono">R200M1579/144</td><td>1 3/4" BSF FITTED BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="120">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="120">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="121"><td class="n">122</td><td class="mono">R200M1579/145</td><td>1 3/4" BSF FITTED BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="121">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="121">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="122"><td class="n">123</td><td class="mono">N792002/10</td><td>1 3/4" BSF HEX NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="122">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="122">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="123"><td class="n">124</td><td class="mono">IF0005A15</td><td>1 3/4" BSF NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="123">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="123">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="124"><td class="n">125</td><td class="mono">P324062/5</td><td>1 3/4" BSF SCREWED PIN</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="124">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="124">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="125"><td class="n">126</td><td class="mono">M210D40054/5</td><td>1 3/4" BSF X 11 3/4" LG STUD</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="125">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="125">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="126"><td class="n">127</td><td class="mono">M210D40054/6</td><td>1 3/4" BSF X 12 1/8" LG STUD</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="126">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="126">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="127"><td class="n">128</td><td class="mono">R200S4173/26</td><td>1 3/4" BSF X 4 1/4" LONG HEX HD BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="127">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="127">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="128"><td class="n">129</td><td class="mono">R200S4173/25</td><td>1 3/4" BSF X 6 5/8" LONG HEX HD BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="128">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="128">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="129"><td class="n">130</td><td class="mono">R200S4173/24</td><td>1 3/4" BSF X 8 5/8" LONG HEX HD BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="129">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="129">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="130"><td class="n">131</td><td class="mono">IF2005A15</td><td>1 3/4INCH HEAVY GAUGE WASHER</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="130">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="130">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="131"><td class="n">132</td><td class="mono">D1100902/9</td><td>1 3/8 " BSF NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="131">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="131">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="132"><td class="n">133</td><td class="mono">122-0085P0001</td><td>1 INCH STEM 6710CH PACKING</td><td>MB</td><td>BOP2</td><td><span class="pill high">BOP2</span><div class="sub">Other Balance of Plant Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="132">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="132">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="133"><td class="n">134</td><td class="mono">122-0083P0001</td><td>1 INCH STEM PACKING SPACER M/C</td><td>MB</td><td>BOP2</td><td><span class="pill high">BOP2</span><div class="sub">Other Balance of Plant Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="133">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="133">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="134"><td class="n">135</td><td class="mono">122-0084P0001</td><td>1 INCHSTEM 6610CH PACKING</td><td>MB</td><td>BOP2</td><td><span class="pill high">BOP2</span><div class="sub">Other Balance of Plant Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="134">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="134">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="135"><td class="n">136</td><td class="mono">D38R47815P70</td><td>1 JOINT COLLE 1''POUR PISTON</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="135">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="135">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="136"><td class="n">137</td><td class="mono">D38R47815P60</td><td>1 JOINT COLLE 3/4 POUR CLAPET</td><td>MB</td><td>GSK1</td><td><span class="pill high">GSK1</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="136">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="136">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="137"><td class="n">138</td><td class="mono">SS-16-RB-8</td><td>1- MNPT X 1/2- FNPT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="137">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="137">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="138"><td class="n">139</td><td class="mono">008-7285P0001</td><td>1 NC</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="138">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="138">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="139"><td class="n">140</td><td class="mono">308T0341P0001</td><td>1 NO 2 MVA 4.16 KV/ 0.480 KV OIL IMMER</td><td>MB</td><td>ELC1</td><td><span class="pill high">ELC1</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="139">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="139">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="140"><td class="n">141</td><td class="mono">312T8411P0001</td><td>1 NO. DRY TYPE 15.75/0.4 KV, 1022KVA EXC</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="140">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="140">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="141"><td class="n">142</td><td class="mono">KWZ6018990P0430</td><td>1 OUTPUT OPTICAL PULSE TRANSCEIVER</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="141">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="141">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="142"><td class="n">143</td><td class="mono">E52K0000350</td><td>1 OUTPUT OPTICAL PULSE TRANSCEIVER MM</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="142">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="142">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="143"><td class="n">144</td><td class="mono">E52K0000350</td><td>1 OUTPUT OPTICAL PULSE TRANSCEIVER MM</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="143">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="143">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="144"><td class="n">145</td><td class="mono">HTCT436310P0003</td><td>1 PHASE POWER SUPPLY</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="144">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="144">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="145"><td class="n">146</td><td class="mono">KWZ7040261P0163</td><td>1 POLE AUTO CIRCUIT BREAKER</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="145">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="145">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="146"><td class="n">147</td><td class="mono">KWZ 702323P0010</td><td>1 RED &amp; 1 BLUE LIGHT &amp; SOUND COMBINATION</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="146">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="146">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="147"><td class="n">148</td><td class="mono">HTCT415881P0001</td><td>1 SET METAL HOSES-METAL HOSE DN40 PN40</td><td>MB</td><td>MEH1</td><td><span class="pill high">MEH1</span><div class="sub">Any Mechanical Item that doesn’t fit ano</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="147">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="147">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="148"><td class="n">149</td><td class="mono">HTCT415881P0001</td><td>1 SET METAL HOSES-METAL HOSE DN40 PN40</td><td>MB</td><td>MEH1</td><td><span class="pill high">MEH1</span><div class="sub">Any Mechanical Item that doesn’t fit ano</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="148">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="148">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="149"><td class="n">150</td><td class="mono">KWZ6018990P0199</td><td>1 SET OF 10 DIODES</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="149">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="149">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="150"><td class="n">151</td><td class="mono">HTCT620322R0002</td><td>1" BOHMER BALL VALVE</td><td>MB</td><td>VLV2</td><td><span class="pill high">VLV2</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="150">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="150">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="151"><td class="n">152</td><td class="mono">HTCT620322R0002</td><td>1" BOHMER BALL VALVE</td><td>MB</td><td>VLV2</td><td><span class="pill high">VLV2</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="151">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="151">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="152"><td class="n">153</td><td class="mono">IF0085A210</td><td>1" BSF SELF LOCKING NUT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="152">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="152">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="153"><td class="n">154</td><td class="mono">IF51439A63</td><td>1" BSF X 2" 1/4 " LG SKT HD SCREW</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="153">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="153">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="154"><td class="n">155</td><td class="mono">IF51439A62</td><td>1" BSF X 2" LG SKT HD SCREW</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="154">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="154">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="155"><td class="n">156</td><td class="mono">IF50009A18</td><td>1" BSF X 3 1/2" LG BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="155">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="155">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="156"><td class="n">157</td><td class="mono">IF50009A16</td><td>1" BSF X 3" LG BOLT</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="156">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="156">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="157"><td class="n">158</td><td class="mono">KW21007478P0001</td><td>1" BUTTERFLY VALVE, 600#</td><td>MB</td><td>VLV2</td><td><span class="pill high">VLV2</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="157">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="157">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="158"><td class="n">159</td><td class="mono">KW21007483P0001</td><td>1" BUTTERFLY VALVE, 600#</td><td>MB</td><td>VLV2</td><td><span class="pill high">VLV2</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="158">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="158">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="159"><td class="n">160</td><td class="mono">R242/1321/258</td><td>1" DIA DOWEL X 3.625" LONG</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="159">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="159">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="160"><td class="n">161</td><td class="mono">HTCZ730117P0001</td><td>1" FDS FLANGE CLASS 600</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="160">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="160">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="161"><td class="n">162</td><td class="mono">HTCZ730117P0001</td><td>1" FDS FLANGE CLASS 600</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="161">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="161">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="162"><td class="n">163</td><td class="mono">KWZ7021118P1016</td><td>1" STEM PACKING</td><td>MB</td><td>GSK2</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="162">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="162">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="163"><td class="n">164</td><td class="mono">KWZ7021118P1018</td><td>1" STEM PACKING</td><td>MB</td><td>GSK2</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="163">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="163">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="164"><td class="n">165</td><td class="mono">KWZ7021118P1019</td><td>1" STEM PACKING</td><td>MB</td><td>GSK2</td><td><span class="pill high">GSK2</span><div class="sub">Gaskets</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="164">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="164">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (3 of 3 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="165"><td class="n">166</td><td class="mono">KW21007477P0001</td><td>1" VALVE, 600# W/ACTUATOR</td><td>MB</td><td>VLV2</td><td><span class="pill high">VLV2</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="165">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="165">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="166"><td class="n">167</td><td class="mono">E39405096000</td><td>1"1/2 NPT INDICATOR</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="166">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="166">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="167"><td class="n">168</td><td class="mono">HTCZ730117P0003</td><td>1,5" FDS FLANGE CLASS 600</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="167">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="167">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="168"><td class="n">169</td><td class="mono">HTCZ730117P0003</td><td>1,5" FDS FLANGE CLASS 600</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="168">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="168">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="169"><td class="n">170</td><td class="mono">X0004AAJ0BA010X</td><td>1.0”, 9000 CLASS, SA182 304/304L</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="169">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="169">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="170"><td class="n">171</td><td class="mono">X0004BAGAKA010X</td><td>1.0”, CLASS 3000, 45 DEG ELBOW</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="170">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="170">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="171"><td class="n">172</td><td class="mono">X0004AAGAKA010X</td><td>1.0”, CLASS 3000, 90 DEG ELBOW</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="171">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="171">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="172"><td class="n">173</td><td class="mono">X0001GARXA010</td><td>1.0”NPS PIPE, SCHEDULE 80S</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="172">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="172">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="173"><td class="n">174</td><td class="mono">X0001W0PXA010</td><td>1.0”NPS, 160SCH</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="173">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="173">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="174"><td class="n">175</td><td class="mono">IS420UCSEH2B</td><td>1.2 GHZ, 2 CORE UNIVERSAL STAND ALONE CO</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="174">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="174">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="175"><td class="n">176</td><td class="mono">IS420UCSEH2C</td><td>1.2 GHZ, 4 CORE UNIVERSAL STAND ALONE CO</td><td>MB</td><td>HDW2</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="175">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="175">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="176"><td class="n">177</td><td class="mono">IC9033C5C5</td><td>1.2 OHMS; 32A 1220W</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="176">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="176">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="177"><td class="n">178</td><td class="mono">IC9033C5C5</td><td>1.2 OHMS; 32A 1220W</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="177">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="177">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="178"><td class="n">179</td><td class="mono">123-7617P0001</td><td>1.2KV 45KV BIL BUSHING ASSEMBLY</td><td>MB</td><td>HDW2</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="178">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="178">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="179"><td class="n">180</td><td class="mono">123-4851P0001</td><td>1.2KV 45KV BIL BUSHING ASSEMBLY 2 INCH ,</td><td>MB</td><td>ELC2</td><td><span class="pill high">ELC2</span><div class="sub">Electrical Items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="179">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="179">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="180"><td class="n">181</td><td class="mono">HTCZ454021R0100</td><td>1.5 IN BALL VALVE CL 3100</td><td>MB</td><td>VLV2</td><td><span class="pill high">VLV2</span><div class="sub">Valves</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="180">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="180">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="181"><td class="n">182</td><td class="mono">003-7098P0001</td><td>1.5 INCH SPINDLE</td><td>MB</td><td>VLP1</td><td><span class="pill high">VLP1</span><div class="sub">Valve parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="181">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="181">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="182"><td class="n">183</td><td class="mono">139T4936P0003</td><td>1.5” 90 DEG MALE ELBOW ORFS /</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="182">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="182">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="183"><td class="n">184</td><td class="mono">X0030FBAXC015</td><td>1.5” TUBE, 0.095 WALL THICKNESS</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="183">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="183">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="184"><td class="n">185</td><td class="mono">ICS-FLX-1</td><td>1.50 INCH OD X .095 INCH MWT TUBE</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="184">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="184">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="185"><td class="n">186</td><td class="mono">ICS-HBD-2</td><td>1.50 INCH OD X .180 INCH MWT TUBE</td><td>MB</td><td>PIP1</td><td><span class="pill high">PIP1</span><div class="sub">Piping</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="185">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="185">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="186"><td class="n">187</td><td class="mono">HTGD668913P1006</td><td>-1/10 BARQ PRESS TRANSMITTER</td><td>MB</td><td>INS1</td><td><span class="pill high">INS1</span><div class="sub">Instrumentation</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="186">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="186">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part)</td><td></td><td></td><td>Flow</td></tr><tr data-k="187"><td class="n">188</td><td class="mono">1CES031190P0001</td><td>1/16" TERYLENE CORD</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="187">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="187">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (1 of 1 matching part) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="188"><td class="n">189</td><td class="mono">D3920370400A</td><td>1/2 COVER PLATE</td><td>MB</td><td>MCH1</td><td><span class="pill high">MCH1</span><div class="sub">Machined items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="188">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="188">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="189"><td class="n">190</td><td class="mono">D3920370400B</td><td>1/2 COVER PLATE</td><td>MB</td><td>MCH1</td><td><span class="pill high">MCH1</span><div class="sub">Machined items</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="189">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="189">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="190"><td class="n">191</td><td class="mono">D3910165300A</td><td>1/2 DIAPHRAGME REP. A</td><td>MB</td><td>PMP1</td><td><span class="pill high">PMP1</span><div class="sub">Pumps or pump parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="190">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="190">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="191"><td class="n">192</td><td class="mono">D3910165400A</td><td>1/2 DIAPHRAGME REP. A</td><td>MB</td><td>PMP1</td><td><span class="pill high">PMP1</span><div class="sub">Pumps or pump parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="191">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="191">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="192"><td class="n">193</td><td class="mono">D3910165300B</td><td>1/2 DIAPHRAGME REP. B</td><td>MB</td><td>PMP1</td><td><span class="pill high">PMP1</span><div class="sub">Pumps or pump parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="192">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="192">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="193"><td class="n">194</td><td class="mono">D3910165400B</td><td>1/2 DIAPHRAGME REP. B</td><td>MB</td><td>PMP1</td><td><span class="pill high">PMP1</span><div class="sub">Pumps or pump parts</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="193">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="193">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts)</td><td></td><td></td><td>Flow</td></tr><tr data-k="194"><td class="n">195</td><td class="mono">D760H02502P02</td><td>1/2 DUM.CYL D1073 A=10,45</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="194">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="194">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="195"><td class="n">196</td><td class="mono">D760H02506P02</td><td>1/2 DUM.CYL D1073 A=10,45</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="195">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="195">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="196"><td class="n">197</td><td class="mono">D760H02501P03</td><td>1/2 DUM.CYL D1073,4 A=11,45</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="196">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="196">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="197"><td class="n">198</td><td class="mono">D760H02505P03</td><td>1/2 DUM.CYL D1073,4 A=11,45</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="197">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="197">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="198"><td class="n">199</td><td class="mono">D760H02139P03</td><td>1/2 DUM.CYL D1123,4 A=11,45</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="198">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="198">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr><tr data-k="199"><td class="n">200</td><td class="mono">D760H02144P03</td><td>1/2 DUM.CYL D1123,4 A=11,45</td><td>MB</td><td>HDW1</td><td><span class="pill high">HDW1</span><div class="sub">Hardware: nuts, bolts, fasteners, etc.</div></td><td class="rv-cell"><button type="button" class="rv-btn ap on" data-act="approve" data-r="199">✓ Approve</button><button type="button" class="rv-btn rj on" data-act="reject" data-r="199">✕ Reject</button></td><td><div class="cbar"><i class="high" style="width:100%"></i></div><b>100%</b></td><td class="why">Exact description match in history (2 of 2 matching parts) [MPG MB → HDW1]</td><td></td><td></td><td>Flow</td></tr></tbody>
+      </table>
+    </div>
+    <div class="more" id="moreWrap"><button type="button" class="btn alt" id="btnMore">Show 200 more (175605 hidden)</button></div>
+    <div class="sub" style="margin-top:8px">Click a row to see the historical parts behind its suggestion.</div>
+  </section>
+
+  <div class="card help">
+    <h2>How the suggestions are made</h2>
+    <ul>
+      <li><b>Data cleaning:</b> when the historical file is loaded, descriptions are trimmed and tidied (extra spaces, line breaks and hidden characters removed), Family Codes are trimmed and upper-cased, and exact duplicate rows are removed. The tool trains on the cleaned data. Your file is not changed.</li>
+      <li><b>Exact description</b> found in history: the search stops there. 100% if history has one code for it; if history is split, the top code scores 80-95% when it has at least half the matches, and the other codes appear as alternatives.</li>
+      <li><b>Exact keyword set</b> (same keywords, different sizes): the search stops there, up to 85%.</li>
+      <li><b>Single keywords</b> are searched only when neither of the above matched: up to 70%.</li>
+      <li><b>Nothing found:</b> the tool shows <b>Need analyst's review</b>.</li>
+      <li><b>Part numbers are not used</b> for matching; only the description is.</li>
+      <li><b>HDW1 / HDW2</b> is decided by MPG: MB gives HDW1; MA, MC or MD gives HDW2. If the MPG is blank or unknown, enter it to resolve.</li>
+      <li><b>Review:</b> Approve the suggested code. If you reject it, Alternative 2 and then Alternative 3 are offered. If those are rejected too, type the code manually.</li>
+      <li><b>Approve all</b> approves every pending 80%+ suggestion in one click. HDW rows with no MPG, and matches where history is split, are skipped by default.</li>
+      <li>Decisions are not saved between runs. Export the CSV before loading new files or changing settings.</li>
+    </ul>
+  </div>
+</main>
+
+<datalist id="codeList"><option value="AERO1"></option><option value="AF1"></option><option value="AF2"></option><option value="BOP1"></option><option value="BOP2"></option><option value="BRG1"></option><option value="BRG2"></option><option value="BSL1"></option><option value="BSL2"></option><option value="C&amp;L"></option><option value="C&amp;LP1"></option><option value="C&amp;LP2"></option><option value="CAPGEN"></option><option value="CAPST"></option><option value="CFS"></option><option value="CIP"></option><option value="CIS"></option><option value="COS"></option><option value="CRHS"></option><option value="CSHS"></option><option value="CSTRL"></option><option value="CT"></option><option value="CTC"></option><option value="EGH"></option><option value="ELC1"></option><option value="ELC2"></option><option value="ENG"></option><option value="EVB"></option><option value="EVDL"></option><option value="EVFS"></option><option value="EVHC"></option><option value="EVILS"></option><option value="EVL"></option><option value="EVLC"></option><option value="EVLS"></option><option value="EVOLS"></option><option value="FAB1"></option><option value="FAB2"></option><option value="FLT1"></option><option value="FLT2"></option><option value="GCAS1"></option><option value="GCAS2"></option><option value="GER1"></option><option value="GER2"></option><option value="GSK1"></option><option value="GSK2"></option><option value="HAZ1"></option><option value="HAZ2"></option><option value="HDW1"></option><option value="HDW2"></option><option value="HGC"></option><option value="HHD"></option><option value="HPOGV"></option><option value="HPTB"></option><option value="HPTCR"></option><option value="HPTHS"></option><option value="HTPV"></option><option value="IC"></option><option value="IGV"></option><option value="INS1"></option><option value="INS2"></option><option value="KITZ1"></option><option value="KITZ2"></option><option value="LCCI"></option><option value="LPTRHSA"></option><option value="LPTS1"></option><option value="LPTS2"></option><option value="LPTS3"></option><option value="LPTS4"></option><option value="LPTSHSA"></option><option value="LPTV1"></option><option value="LPTV2"></option><option value="LPTV3"></option><option value="LPTV4"></option><option value="MCH1"></option><option value="MCH2"></option><option value="MEH1"></option><option value="MEH2"></option><option value="MG"></option><option value="MOT1"></option><option value="MOT2"></option><option value="MR"></option><option value="NFLD"></option><option value="NZPT1"></option><option value="NZPT2"></option><option value="OGV"></option><option value="PIP1"></option><option value="PIP2"></option><option value="PKG1"></option><option value="PKG2"></option><option value="PMP1"></option><option value="PMP2"></option><option value="PPKG1"></option><option value="PPKG2"></option><option value="RAW1"></option><option value="RAW2"></option><option value="RTRB"></option><option value="RTRC"></option><option value="RTRT"></option><option value="S1B"></option><option value="S1R"></option><option value="S1S"></option><option value="S1V"></option><option value="S2B"></option><option value="S2R"></option><option value="S2S"></option><option value="S2V"></option><option value="S3B"></option><option value="S3R"></option><option value="S3S"></option><option value="S3V"></option><option value="S4B"></option><option value="S4R"></option><option value="S4S"></option><option value="S4V"></option><option value="S5B"></option><option value="S5R"></option><option value="S5S"></option><option value="S5V"></option><option value="S6R"></option><option value="S6S"></option><option value="S7R"></option><option value="S8R"></option><option value="S9R"></option><option value="SBFON"></option><option value="SEVB"></option><option value="SEVC"></option><option value="SEVILS"></option><option value="SEVL"></option><option value="SEVLC"></option><option value="SEVOLC"></option><option value="SEVOLS"></option><option value="SHLL"></option><option value="SRTR"></option><option value="STDC1"></option><option value="STDC2"></option><option value="TCP1"></option><option value="TCP2"></option><option value="TH"></option><option value="TIS"></option><option value="TPPT1"></option><option value="TPPT2"></option><option value="TVC"></option><option value="VANE"></option><option value="VLP1"></option><option value="VLP2"></option><option value="VLV1"></option><option value="VLV2"></option><option value="Z1C"></option><option value="Z1S"></option><option value="Z2S"></option></datalist>
+<div id="scrim"></div>
+<aside id="drawer"><button class="dclose" id="dclose" type="button">×</button><div id="dbody"></div></aside>
+
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id);};
+var S={hist:null,input:null,results:null,runId:0,epoch:0,filter:'all',q:'',shown:200,sel:-1,mode:'file',inName:'AssignFamilyCode',skippedFilled:0};
+var REVIEW_TXT="Need analyst's review";
+var STOP='|INCH|FINE|LONG|THE|FOR|AND|WITH|DIA|FOOT|BSF|BSW|NEW|USE|';
+var ABBR={SCR:'SCREW',HX:'HEX',HD:'HEAD',SKT:'SOCKET',WSHR:'WASHER'};
+var HDW_RE=/^HDW[12]$/;
+
+var HIST_SPEC=[
+  {key:'part',label:'Part Number',names:['part number','material','part no','part #']},
+  {key:'desc',label:'Description',req:true,names:['description','material description','part description']},
+  {key:'fam',label:'Family Code',req:true,names:['family code']},
+  {key:'famDesc',label:'Family Code Description',names:['family code description']},
+  {key:'cat',label:'Part Category',names:['part category']},
+  {key:'des',label:'Part Designation',names:['part designation']}
+];
+var IN_SPEC=[
+  {key:'mat',label:'Material',names:['material','part number','part no']},
+  {key:'desc',label:'Material description',req:true,names:['material description','description','part description']},
+  {key:'fam',label:'Family Code',names:['family code']},
+  {key:'grp',label:'Material pricing grp',names:['material pricing grp','material pricing group','mpg']}
+];
+
+/* ---------- basic helpers ---------- */
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+function txt(v){return v==null?'':String(v).trim();}
+function norm(h){return String(h==null?'':h).replace(/[\u0000\ufeff]/g,'').replace(/\u00a0/g,' ').toLowerCase().replace(/\s+/g,' ').trim();}
+function tick(){return new Promise(function(r){setTimeout(r,0);});}
+function csvq(v){return '"'+String(v==null?'':v).replace(/"/g,'""')+'"';}
+function cleanText(v){
+  return txt(v).replace(/[\u200b-\u200d\u2060\u00ad]/g,'').replace(/[\u0000-\u0008\u000e-\u001f\u007f]/g,'').replace(/\s+/g,' ').trim();
+}
+function normDesc(s){return String(s==null?'':s).toUpperCase().replace(/[^A-Z0-9]+/g,' ').trim();}
+function cellv(r,i){return (i>=0&&r[i]!=null)?String(r[i]).trim():'';}
+function setStatus(k,msg,cls){var el=$('st-'+k);el.textContent=msg;el.className='status'+(cls?' '+cls:'');}
+function setBar(k,p){$('bar-'+k).style.width=Math.max(0,Math.min(100,p))+'%';}
+function gError(m){var e=$('gerr');if(m){e.textContent=m;e.style.display='block';}else{e.textContent='';e.style.display='none';}}
+function gShow(b){$('res').style.display=b?'block':'none';$('hint').style.display=b?'none':'block';}
+function setHint(t){$('hint').textContent=t;}
+
+/* ---------- tokens ---------- */
+function tokens(s){
+  var parts=String(s||'').toUpperCase().split(/[^A-Z0-9]+/),seen={},out=[];
+  parts.forEach(function(t){
+    if(!t)return;
+    if(ABBR[t])t=ABBR[t];
+    if(t.length<3)return;
+    if(/[0-9]/.test(t))return;
+    if(t.length>3&&t.charAt(t.length-1)==='S'&&t.slice(-2)!=='SS')t=t.slice(0,-1);
+    if(STOP.indexOf('|'+t+'|')>=0)return;
+    if(!seen[t]){seen[t]=1;out.push(t);}
+  });
+  return out;
+}
+
+/* ================= file reading ================= */
+function parseCsv(text,d){
+  var rows=[],row=[],f='',q=false,i=0,n=text.length,c;
+  if(text.charCodeAt(0)===0xFEFF)i=1;
+  for(;i<n;i++){
+    c=text.charAt(i);
+    if(q){
+      if(c==='"'){if(text.charAt(i+1)==='"'){f+='"';i++;}else q=false;}
+      else f+=c;
+    }else if(c==='"')q=true;
+    else if(c===d){row.push(f);f='';}
+    else if(c==='\n'||c==='\r'){
+      if(c==='\r'&&text.charAt(i+1)==='\n')i++;
+      row.push(f);f='';rows.push(row);row=[];
+    }else f+=c;
+  }
+  if(f!==''||row.length){row.push(f);rows.push(row);}
+  return rows;
+}
+function xdec(s){
+  if(s.indexOf('&')<0)return s;
+  return s.replace(/&(#x[0-9a-fA-F]+|#\d+|lt|gt|amp|quot|apos);/g,function(m,e){
+    if(e==='lt')return '<';if(e==='gt')return '>';if(e==='amp')return '&';if(e==='quot')return '"';if(e==='apos')return "'";
+    var cp=e.charAt(1)==='x'?parseInt(e.slice(2),16):parseInt(e.slice(1),10);
+    try{return String.fromCodePoint(cp);}catch(x){return '';}
+  });
+}
+function attr(s,n){var m=new RegExp('\\b'+n+'="([^"]*)"').exec(s);return m?m[1]:null;}
+
+function zipIndex(u8){
+  var dv=new DataView(u8.buffer,u8.byteOffset,u8.byteLength),i=u8.length-22;
+  while(i>=0&&dv.getUint32(i,true)!==0x06054b50)i--;
+  if(i<0)throw new Error('This does not look like a valid .xlsx file.');
+  var n=dv.getUint16(i+10,true),p=dv.getUint32(i+16,true),files={},k,dec=new TextDecoder('utf-8');
+  for(k=0;k<n;k++){
+    if(dv.getUint32(p,true)!==0x02014b50)break;
+    var method=dv.getUint16(p+10,true),csize=dv.getUint32(p+20,true),nl=dv.getUint16(p+28,true),el=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lho=dv.getUint32(p+42,true);
+    var name=dec.decode(u8.subarray(p+46,p+46+nl));
+    files[name]={method:method,csize:csize,lho:lho};
+    p+=46+nl+el+cl;
+  }
+  return {files:files,dv:dv};
+}
+async function zipText(u8,zip,name){
+  var f=zip.files[name];
+  if(!f)return null;
+  var dv=zip.dv,nl=dv.getUint16(f.lho+26,true),el=dv.getUint16(f.lho+28,true),st=f.lho+30+nl+el;
+  var data=u8.subarray(st,st+f.csize),bytes;
+  if(f.method===0)bytes=data;
+  else if(f.method===8){
+    if(typeof DecompressionStream==='undefined')throw new Error('This browser cannot read .xlsx files. Use a current Chrome or Edge, or save the file as .csv.');
+    bytes=new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+  }else throw new Error('Unsupported compression in .xlsx file.');
+  return new TextDecoder('utf-8').decode(bytes);
+}
+function colNum(letters){var n=0,i;for(i=0;i<letters.length;i++)n=n*26+(letters.charCodeAt(i)-64);return n-1;}
+
+async function parseSheet(xml,ss,onProg){
+  var rows=[],re=/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g,m,cnt=0,tre=/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g,len=xml.length;
+  while((m=re.exec(xml))!==null){
+    var a=m[1],inner=m[2];
+    if(!inner)continue;
+    var ref=/\br="([A-Z]+)(\d+)"/.exec(a);
+    if(!ref)continue;
+    var t=attr(a,'t'),val='',vm;
+    if(t==='inlineStr'){
+      var mm;tre.lastIndex=0;
+      while((mm=tre.exec(inner))!==null)val+=xdec(mm[1]);
+    }else{
+      vm=/<v>([\s\S]*?)<\/v>/.exec(inner);
+      if(!vm)continue;
+      if(t==='s')val=ss[parseInt(vm[1],10)]||'';
+      else if(t==='b')val=vm[1]==='1'?'TRUE':'FALSE';
+      else if(t==='e')val='';
+      else val=xdec(vm[1]);
+    }
+    if(val==='')continue;
+    var rn=parseInt(ref[2],10)-1,cn=colNum(ref[1]);
+    if(!rows[rn])rows[rn]=[];
+    rows[rn][cn]=val;
+    if(++cnt%60000===0){if(onProg)onProg(m.index/len);await tick();}
+  }
+  var i;
+  for(i=0;i<rows.length;i++)if(!rows[i])rows[i]=[];
+  return rows;
+}
+
+function findMap(rows,spec){
+  var h,limit=Math.min(rows.length,15);
+  for(h=0;h<limit;h++){
+    var cells=rows[h].map(norm),map={},ok=true;
+    spec.forEach(function(f){
+      var idx=-1,j;
+      for(j=0;j<cells.length;j++){if(cells[j]&&f.names.indexOf(cells[j])>=0){idx=j;break;}}
+      map[f.key]=idx;
+      if(f.req&&idx<0)ok=false;
+    });
+    if(ok){
+      var hdrs=rows[h].map(function(x){return txt(x);});
+      while(hdrs.length&&!hdrs[hdrs.length-1])hdrs.pop();
+      return {hr:h,map:map,headers:hdrs,data:rows.slice(h+1)};
+    }
+  }
+  return null;
+}
+function missingMsg(rows,spec){
+  var first=null,i;
+  for(i=0;i<rows.length;i++){if(rows[i].some(function(x){return txt(x);})){first=rows[i];break;}}
+  var hdr=first?first.map(function(x){return String(x==null?'':x).replace(/[\u0000\ufeff]/g,'').trim();}).filter(Boolean).join(', '):'(empty file)';
+  var need=spec.filter(function(f){return f.req;}).map(function(f){return f.label;}).join(', ');
+  return 'Column(s) not found: '+need+'. Headers found: '+hdr;
+}
+
+async function loadXlsx(u8,spec,onProg){
+  var zip=zipIndex(u8);
+  var wb=await zipText(u8,zip,'xl/workbook.xml');
+  if(!wb)throw new Error('Could not find the workbook inside the .xlsx file.');
+  var relsXml=await zipText(u8,zip,'xl/_rels/workbook.xml.rels')||'',rels={},m,re;
+  re=/<Relationship\b[^>]*>/g;
+  while((m=re.exec(relsXml))!==null){var id=attr(m[0],'Id'),tg=attr(m[0],'Target');if(id&&tg)rels[id]=tg;}
+  var sheets=[];
+  re=/<sheet\b[^>]*>/g;
+  while((m=re.exec(wb))!==null){
+    var nm=attr(m[0],'name'),rid=attr(m[0],'r:id'),tg2=rels[rid];
+    if(!tg2)continue;
+    tg2=tg2.charAt(0)==='/'?tg2.slice(1):'xl/'+tg2;
+    sheets.push({name:xdec(nm||''),path:tg2});
+  }
+  if(!sheets.length)throw new Error('No sheets found in the .xlsx file.');
+  var sst=await zipText(u8,zip,'xl/sharedStrings.xml'),ss=[];
+  if(sst){
+    var sre=/<si\b[^>]*?(?:\/>|>([\s\S]*?)<\/si>)/g,sm;
+    while((sm=sre.exec(sst))!==null){
+      var inner=(sm[1]||'').replace(/<rPh\b[\s\S]*?<\/rPh>/g,''),tre=/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g,tm,v='';
+      while((tm=tre.exec(inner))!==null)v+=xdec(tm[1]);
+      ss.push(v);
+    }
+  }
+  var firstRows=null,si;
+  for(si=0;si<sheets.length;si++){
+    var xml=await zipText(u8,zip,sheets[si].path);
+    if(!xml)continue;
+    var rows=await parseSheet(xml,ss,onProg);
+    if(!firstRows)firstRows=rows;
+    var t=findMap(rows,spec);
+    if(t){t.sheet=sheets[si].name;return t;}
+  }
+  throw new Error(missingMsg(firstRows||[],spec));
+}
+
+async function loadTable(file,spec,onProg){
+  var u8=new Uint8Array(await file.arrayBuffer());
+  if(u8.length>3&&u8[0]===0x50&&u8[1]===0x4B)return await loadXlsx(u8,spec,onProg);
+  if(u8.length>3&&u8[0]===0xD0&&u8[1]===0xCF)throw new Error('Old .xls format is not supported. Open it in Excel and use Save As .xlsx or .csv.');
+  var enc='utf-8';
+  if(u8.length>=2&&u8[0]===0xFF&&u8[1]===0xFE)enc='utf-16le';
+  else if(u8.length>=2&&u8[0]===0xFE&&u8[1]===0xFF)enc='utf-16be';
+  else if(u8.length>=4&&u8[1]===0&&u8[3]===0)enc='utf-16le';
+  var text=new TextDecoder(enc).decode(u8);
+  var nlp=text.search(/[\r\n]/),line=nlp<0?text:text.slice(0,nlp);
+  var cT=(line.match(/\t/g)||[]).length,cC=(line.match(/,/g)||[]).length,cS=(line.match(/;/g)||[]).length;
+  var d=',';
+  if(cT>cC&&cT>=cS)d='\t';else if(cS>cC)d=';';
+  await tick();
+  var rows=parseCsv(text,d);
+  var t=findMap(rows,spec);
+  if(!t)throw new Error(missingMsg(rows,spec));
+  return t;
+}
+
+/* ================= learn from history ================= */
+function bumpEv(m,code,id){
+  var e=m.get(code);
+  if(!e){e={c:0,ex:[]};m.set(code,e);}
+  e.c++;
+  if(e.ex.length<3)e.ex.push(id);
+}
+async function learn(t,onProg){
+  var m=t.map,data=t.data,i,H={n:0,total:0,skipped:0,part:[],desc:[],code:[],descIdx:new Map(),setIdx:new Map(),tok:new Map(),codes:new Map(),codeDesc:new Map(),catTop:new Map(),cleaned:{desc:0,fam:0,dups:0,noDesc:0}};
+  var catCnt=new Map(),seen=new Set(),len=data.length;
+  for(i=0;i<len;i++){
+    if(i%4000===0){onProg(i/len);await tick();}
+    var r=data[i];
+    var rawDesc=(m.desc>=0&&r[m.desc]!=null)?String(r[m.desc]):'';
+    var rawFam=(m.fam>=0&&r[m.fam]!=null)?String(r[m.fam]):'';
+    var desc=cleanText(rawDesc),fam=cleanText(rawFam).toUpperCase(),part=cleanText(cellv(r,m.part));
+    if(!desc&&!fam&&!part)continue;
+    H.total++;
+    if(!fam){H.skipped++;continue;}
+    if(!desc){H.cleaned.noDesc++;continue;}
+    if(desc!==rawDesc)H.cleaned.desc++;
+    if(fam!==rawFam)H.cleaned.fam++;
+    if(part){
+      var dk=part.toUpperCase()+'|'+normDesc(desc)+'|'+fam;
+      if(seen.has(dk)){H.cleaned.dups++;continue;}
+      seen.add(dk);
+    }
+    var id=H.part.length;
+    H.part.push(part);H.desc.push(desc);H.code.push(fam);
+    H.n++;
+    H.codes.set(fam,(H.codes.get(fam)||0)+1);
+    var fd=cleanText(cellv(r,m.famDesc));
+    if(fd&&!H.codeDesc.has(fam))H.codeDesc.set(fam,fd);
+    var nd=normDesc(desc);
+    if(nd){
+      var e=H.descIdx.get(nd);
+      if(!e){e=new Map();H.descIdx.set(nd,e);}
+      bumpEv(e,fam,id);
+    }
+    var toks=tokens(desc);
+    if(toks.length){
+      var sk=toks.slice().sort().join(' '),se=H.setIdx.get(sk);
+      if(!se){se=new Map();H.setIdx.set(sk,se);}
+      bumpEv(se,fam,id);
+    }
+    toks.forEach(function(tk){
+      var te=H.tok.get(tk);
+      if(!te){te=new Map();H.tok.set(tk,te);}
+      bumpEv(te,fam,id);
+    });
+    if(m.cat>=0&&m.des>=0){
+      var cat=cleanText(cellv(r,m.cat)).toUpperCase(),des=cleanText(cellv(r,m.des));
+      if(cat&&des){
+        var cm=catCnt.get(cat);
+        if(!cm){cm=new Map();catCnt.set(cat,cm);}
+        cm.set(des,(cm.get(des)||0)+1);
+      }
+    }
+  }
+  catCnt.forEach(function(cm,cat){
+    var best='',bc=0;
+    cm.forEach(function(c,d){if(c>bc){bc=c;best=d;}});
+    H.catTop.set(cat,best);
+  });
+  onProg(1);
+  return H;
+}
+
+/* ================= suggestion logic ================= */
+function mpgToHdw(mpg){
+  if(mpg==='MB')return 'HDW1';
+  if(mpg==='MA'||mpg==='MC'||mpg==='MD')return 'HDW2';
+  return '';
+}
+function mergeHdw(m){
+  var out=new Map();
+  m.forEach(function(v,code){
+    var k=HDW_RE.test(code)?'HDW*':code,o=out.get(k);
+    if(!o){o={c:0,ex:[]};out.set(k,o);}
+    o.c+=v.c;
+    v.ex.forEach(function(id){if(o.ex.length<3&&o.ex.indexOf(id)<0)o.ex.push(id);});
+  });
+  return out;
+}
+function suggest(desc,grp,H){
+  var mpg=txt(grp).toUpperCase(),hdw=mpgToHdw(mpg);
+  function fin(code){return code==='HDW*'?hdw:code;}
+  function note(code,why){return code==='HDW*'?why+' [MPG '+mpg+' \u2192 '+hdw+']':why;}
+  var cand=new Map();
+  function add(code,sc,why,ex){
+    if(!code)return;
+    var c=cand.get(code);
+    if(!c||sc>c.sc)cand.set(code,{code:code,sc:sc,why:why,ex:ex||[]});
+  }
+  function scoreGroup(e,capSingle,capMulti,label){
+    if(hdw)e=mergeHdw(e);
+    var tot=0;
+    e.forEach(function(v){tot+=v.c;});
+    e.forEach(function(v,code){
+      var share=100*v.c/tot,sc;
+      if(e.size===1)sc=capSingle;
+      else if(share>=50)sc=Math.min(capMulti,Math.max(80,share));
+      else sc=share;
+      var why=label+' ('+v.c+' of '+tot+' matching part'+(tot>1?'s':'')+')';
+      if(e.size>1)why+=' - history also has other codes for this match';
+      add(fin(code),sc,note(code,why),v.ex);
+    });
+  }
+  var toks=tokens(desc),nd=normDesc(desc),kind='none';
+
+  // Step 1: exact description - stop here if found
+  var eE=nd?H.descIdx.get(nd):null;
+  if(eE){scoreGroup(eE,100,95,'Exact description match in history');kind='exact';}
+
+  // Step 2: exact keyword set - stop here if found
+  if(kind==='none'&&toks.length){
+    var eS=H.setIdx.get(toks.slice().sort().join(' '));
+    if(eS){scoreGroup(eS,85,85,'All keywords ('+toks.join(', ')+') match history descriptions');kind='keywordset';}
+  }
+
+  // Step 3: single keywords - only when nothing above matched (capped at 70)
+  if(kind==='none'){
+    var bt=new Map();
+    toks.forEach(function(t){
+      var en=H.tok.get(t);
+      if(!en)return;
+      if(hdw)en=mergeHdw(en);
+      var tt=0;
+      en.forEach(function(v){tt+=v.c;});
+      en.forEach(function(v,code){
+        var sc=70*(v.c/tt)*(tt/(tt+1)),b=bt.get(code),q;
+        if(!b){bt.set(code,{best:sc,agree:1,hit:[t],ex:v.ex.slice()});}
+        else{
+          if(sc>b.best)b.best=sc;
+          b.agree++;b.hit.push(t);
+          for(q=0;q<v.ex.length;q++){if(b.ex.length<3&&b.ex.indexOf(v.ex[q])<0)b.ex.push(v.ex[q]);}
+        }
+      });
+    });
+    bt.forEach(function(b,code){
+      var sc=Math.min(70,b.best+5*(b.agree-1));
+      add(fin(code),sc,note(code,'Keyword(s) from the description found in history: '+b.hit.join(', ')),b.ex);
+    });
+    if(bt.size)kind='keyword';
+  }
+
+  var arr=[];
+  cand.forEach(function(c){arr.push(c);});
+  arr.sort(function(a,b){return b.sc-a.sc;});
+  var top=arr.slice(0,3),res={top:top,sug:'',conf:0,why:'',alt2:'',alt3:'',des:'',kind:kind,needMpg:false,split:false};
+  if(top.length){
+    res.sug=top[0].code;res.conf=Math.round(top[0].sc);res.why=top[0].why;
+    res.split=/also has other codes/.test(res.why);
+    if(top[1])res.alt2=top[1].code+' ('+Math.round(top[1].sc)+'%)';
+    if(top[2])res.alt3=top[2].code+' ('+Math.round(top[2].sc)+'%)';
+    if(HDW_RE.test(top[0].code)&&!hdw){
+      res.needMpg=true;
+      if(!mpg)res.why+=' - HDW1/HDW2 depends on MPG: enter the MPG to resolve';
+      else res.why+=" - MPG '"+mpg+"' not recognised (expected MB, MA, MC or MD), so HDW1/HDW2 is not resolved";
+    }
+  }else{
+    res.why=desc?'No exact description or keyword match in history':'No description given';
+  }
+  if(mpg&&H.catTop.has(mpg))res.des=H.catTop.get(mpg);
+  return res;
+}
+function cls(r){
+  if(!r.sug)return 'none';
+  if(r.conf>=80)return 'high';
+  if(r.conf>=30)return 'med';
+  return 'none';
+}
+
+/* ================= run ================= */
+async function run(){
+  if(!S.hist||!S.input)return;
+  var id=++S.runId;
+  S.results=null;S.sel=-1;
+  render();
+  var rows=S.input.rows,res=[],skipped=0,re=$('reSuggest').checked,defG=txt($('defMpg').value).toUpperCase(),i;
+  for(i=0;i<rows.length;i++){
+    if(id!==S.runId)return;
+    if(i%300===0){await tick();if(id!==S.runId)return;}
+    var r=rows[i];
+    if(r.fam&&!re){skipped++;continue;}
+    var g=txt(r.grp).toUpperCase()||defG;
+    var o=suggest(r.desc,g,S.hist);
+    o.i=i;o.k=res.length;o.mat=r.mat;o.desc=r.desc;o.grp=g;o.cur=r.fam;
+    o.st=0;o.fin='';o.man='';o.bulk=false;
+    res.push(o);
+  }
+  if(id!==S.runId)return;
+  S.results=res;S.skippedFilled=skipped;
+  S.filter='all';S.shown=200;
+  document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c.getAttribute('data-f')==='all');});
+  render();
+}
+
+/* ================= analyst review ================= */
+function finalOf(r){
+  if(r.fin)return r.fin;
+  if(r.st>=r.top.length)return r.man;
+  return '';
+}
+function updateReviewSummary(){
+  if(!S.results){$('rvsum').textContent='';return;}
+  var a=0,alt=0,man=0,miss=0,p=0;
+  S.results.forEach(function(r){
+    if(r.fin){if(r.st===0)a++;else alt++;}
+    else if(r.st>=r.top.length){man++;if(!r.man)miss++;}
+    else p++;
+  });
+  $('rvsum').textContent='Analyst review: '+a+' approved (suggested), '+alt+' approved (alternative), '+man+' manual'+(miss?' ('+miss+' still need a typed code)':'')+', '+p+' pending.';
+  updateBulkInfo();
+}
+function reviewCell(r){
+  var n=r.top.length,h='<td class="rv-cell">';
+  if(r.fin){
+    h+='<span class="rv-ok">&#10003; '+esc(r.fin)+'</span> <span class="rv-lbl">('+(r.st===0?(r.bulk?'suggested, bulk':'suggested'):'alternative '+(r.st+1))+')</span> ';
+    h+='<button type="button" class="rv-btn" data-act="undo" data-r="'+r.k+'">Undo</button>';
+  }else if(r.st<n){
+    var c=r.top[r.st];
+    if(r.st>0)h+='<div class="rv-lbl">Alternative '+(r.st+1)+': <b>'+esc(c.code)+'</b> ('+Math.round(c.sc)+'%)</div>';
+    h+='<button type="button" class="rv-btn ap on" data-act="approve" data-r="'+r.k+'">&#10003; Approve</button>';
+    h+='<button type="button" class="rv-btn rj on" data-act="reject" data-r="'+r.k+'">&#10005; Reject</button>';
+    if(r.st>0)h+='<button type="button" class="rv-btn" data-act="undo" data-r="'+r.k+'">Undo</button>';
+  }else{
+    h+='<div class="rv-lbl">'+(n?'All '+n+' rejected. Type the family code:':'No suggestion. Type the family code:')+'</div>';
+    h+='<input type="text" class="rv-man'+(r.man?'':' bad')+'" data-man="'+r.k+'" list="codeList" placeholder="Type family code" value="'+esc(r.man)+'" maxlength="20">';
+    if(n)h+='<button type="button" class="rv-btn" data-act="undo" data-r="'+r.k+'" style="margin-top:5px">Undo</button>';
+  }
+  return h+'</td>';
+}
+function reviewClick(b){
+  var r=S.results[parseInt(b.getAttribute('data-r'),10)];
+  if(!r)return;
+  var act=b.getAttribute('data-act');
+  r.bulk=false;
+  if(act==='approve'&&r.st<r.top.length)r.fin=r.top[r.st].code;
+  else if(act==='reject'){r.st++;r.man='';}
+  else if(act==='undo'){r.st=0;r.fin='';r.man='';}
+  renderRows();
+  updateReviewSummary();
+  if(!r.fin&&r.st>=r.top.length){
+    var inp=document.querySelector('input[data-man="'+r.k+'"]');
+    if(inp)inp.focus();
+  }
+}
+
+/* ---------- bulk approve (80%+) ---------- */
+function isHigh(r){return !r.fin&&r.st===0&&r.sug&&r.conf>=80;}
+function eligible(r){return isHigh(r)&&!r.needMpg&&!($('skipSplit').checked&&r.split);}
+function updateBulkInfo(){
+  if(!S.results){$('bulkInfo').textContent='';return;}
+  var el=0,done=0;
+  S.results.forEach(function(r){
+    if(eligible(r))el++;
+    if(r.bulk&&r.fin)done++;
+  });
+  $('btnAcceptAll').disabled=!el;
+  $('btnAcceptAll').textContent='\u2713 Approve all high-confidence (80%+)'+(el?' ('+el+')':'');
+  $('btnUndoBulk').disabled=!done;
+  $('bulkInfo').textContent=done?done+' approved in bulk.':'';
+}
+function acceptAll(){
+  if(!S.results)return;
+  var list=S.results.filter(eligible),skipMpg=0,skipSplit=0;
+  S.results.forEach(function(r){
+    if(isHigh(r)&&!eligible(r)){if(r.needMpg)skipMpg++;else skipSplit++;}
+  });
+  if(!list.length)return;
+  var msg='Approve the suggested Family Code for '+list.length+' row(s) with 80% confidence or more?';
+  if(skipMpg)msg+='\n\n'+skipMpg+' HDW row(s) skipped: enter the MPG first.';
+  if(skipSplit)msg+='\n'+skipSplit+' row(s) skipped: history is split between codes.';
+  if(!confirm(msg))return;
+  list.forEach(function(r){r.fin=r.sug;r.bulk=true;});
+  renderRows();
+  updateReviewSummary();
+}
+function undoBulk(){
+  if(!S.results)return;
+  S.results.forEach(function(r){
+    if(r.bulk&&r.fin&&r.st===0)r.fin='';
+    r.bulk=false;
+  });
+  renderRows();
+  updateReviewSummary();
+}
+
+/* ================= render ================= */
+function rowHtml(r){
+  var c=cls(r),cl=[],n=r.top.length;
+  if(r.k===S.sel)cl.push('sel');
+  if(r.fin)cl.push('ap');
+  else if(r.st>0&&r.st>=n)cl.push('rj');
+  var h='<tr data-k="'+r.k+'"'+(cl.length?' class="'+cl.join(' ')+'"':'')+'><td class="n">'+(r.k+1)+'</td><td class="mono">'+esc(r.mat)+'</td><td>'+esc(r.desc)+'</td><td>'+esc(r.grp)+'</td><td>'+esc(r.cur)+'</td>';
+  if(!r.sug){
+    return h+'<td><span class="pill none">'+REVIEW_TXT+'</span></td>'+reviewCell(r)+'<td></td><td class="why">'+esc(r.why)+'</td><td></td><td></td><td>'+esc(r.des)+'</td></tr>';
+  }
+  var cd=S.hist.codeDesc.get(r.sug)||'';
+  h+='<td><span class="pill '+c+'">'+esc(r.sug)+'</span>'+(cd?'<div class="sub">'+esc(cd)+'</div>':'')+(c==='none'?'<div class="sub rev">'+REVIEW_TXT+'</div>':'')+'</td>'+reviewCell(r);
+  h+='<td><div class="cbar"><i class="'+c+'" style="width:'+r.conf+'%"></i></div><b>'+r.conf+'%</b></td>';
+  h+='<td class="why">'+esc(r.why)+'</td><td>'+esc(r.alt2)+'</td><td>'+esc(r.alt3)+'</td><td>'+esc(r.des)+'</td></tr>';
+  return h;
+}
+function filtered(){
+  var q=S.q.toLowerCase();
+  return S.results.filter(function(r){
+    if(S.filter!=='all'&&cls(r)!==S.filter)return false;
+    if(q){
+      var s=(r.mat+' '+r.desc+' '+r.sug+' '+r.grp+' '+r.fin+' '+r.man).toLowerCase();
+      if(s.indexOf(q)<0)return false;
+    }
+    return true;
+  });
+}
+function renderRows(){
+  if(!S.results)return;
+  var f=filtered(),h='',i,lim=Math.min(f.length,S.shown);
+  if(!f.length)h='<tr><td colspan="12" style="text-align:center;color:var(--mut);padding:20px">No rows match the current filter.</td></tr>';
+  for(i=0;i<lim;i++)h+=rowHtml(f[i]);
+  $('tbody').innerHTML=h;
+  var mw=$('moreWrap');
+  if(f.length>lim){
+    mw.innerHTML='<button type="button" class="btn alt" id="btnMore">Show 200 more ('+(f.length-lim)+' hidden)</button>';
+    $('btnMore').addEventListener('click',function(){S.shown+=200;renderRows();});
+  }else mw.innerHTML='';
+}
+function render(){
+  if(!S.results){
+    gShow(false);
+    if(S.hist&&S.input)setHint('Generating suggestions ...');
+    else if(S.hist)setHint(S.mode==='manual'?'Type up to 5 parts and click "Get suggestions".':'Waiting for the AssignFamilyCode file ...');
+    else if(S.input)setHint('Waiting for the historical data ...');
+    else setHint('Select the historical data, then add your materials.');
+    return;
+  }
+  gShow(true);
+  var n=S.results.length,cnt={all:n,high:0,med:0,none:0};
+  S.results.forEach(function(r){cnt[cls(r)]++;});
+  var tiles=[['Materials',n],['High (80%+)',cnt.high],['Review (30-79%)',cnt.med],["Need analyst's review",cnt.none],['History rows learned',S.hist.n.toLocaleString()]];
+  if(S.skippedFilled)tiles.push(['Already coded (skipped)',S.skippedFilled]);
+  $('tiles').innerHTML=tiles.map(function(t){return '<div class="tile"><b>'+t[1]+'</b><span>'+esc(t[0])+'</span></div>';}).join('');
+  ['all','high','med','none'].forEach(function(k){$('cnt-'+k).textContent=cnt[k];});
+  updateReviewSummary();
+  renderRows();
+}
+
+/* ================= detail drawer ================= */
+function openDrawer(k){
+  var r=S.results[k];
+  if(!r)return;
+  S.sel=k;
+  var h='<h3>'+esc(r.mat||'(no part number)')+'</h3>';
+  h+='<div class="kv"><span>Description</span><b>'+esc(r.desc)+'</b></div>';
+  h+='<div class="kv"><span>Material pricing group (MPG)</span><b>'+esc(r.grp||'-')+'</b></div>';
+  h+='<div class="kv"><span>Current Family Code</span><b>'+esc(r.cur||'-')+'</b></div>';
+  h+='<div class="kv"><span>Analyst decision</span><b>'+(r.fin?('Approved: '+esc(r.fin)):(r.st>0&&r.st>=r.top.length?('Rejected all'+(r.man?' - '+esc(r.man):'')):'Pending'))+'</b></div>';
+  if(!r.top.length){
+    h+='<div class="sg"><b>'+REVIEW_TXT+'</b><div class="why">This description was not found in history, and none of its keywords match any historical part. Search the material master manually, or load a larger historical extract.</div></div>';
+  }else{
+    r.top.forEach(function(c,i){
+      h+='<div class="sg"><b>'+(i===0?'Suggested':'Alternative '+(i+1))+': '+esc(c.code)+'</b> ('+Math.round(c.sc)+'%)';
+      var cd=S.hist.codeDesc.get(c.code);
+      if(cd)h+='<div class="sub">'+esc(cd)+'</div>';
+      h+='<div class="why">'+esc(c.why)+'</div>';
+      c.ex.forEach(function(id){
+        h+='<div class="ev"><b>'+esc(S.hist.part[id]||'-')+'</b> &middot; '+esc(S.hist.desc[id])+' &rarr; <b>'+esc(S.hist.code[id])+'</b></div>';
+      });
+      h+='</div>';
+    });
+  }
+  $('dbody').innerHTML=h;
+  $('drawer').classList.add('open');
+  $('scrim').style.display='block';
+  renderRows();
+}
+function closeDrawer(){
+  $('drawer').classList.remove('open');
+  $('scrim').style.display='none';
+  S.sel=-1;
+  renderRows();
+}
+
+/* ================= export ================= */
+function exportCsv(){
+  if(!S.results||!S.input)return;
+  var miss=S.results.filter(function(r){return r.st>0&&r.st>=r.top.length&&!r.fin&&!r.man;}).length;
+  if(miss&&!confirm(miss+' row(s) had all suggestions rejected but no family code was typed. Export anyway?'))return;
+  var inp=S.input,hdr=inp.headers.slice(),hl=inp.headers.length;
+  var fillMin=parseInt($('fillMin').value,10)||0,famIdx=inp.map.fam,addFam=false;
+  var anyFinal=S.results.some(function(r){return !!finalOf(r);});
+  if((fillMin>0||anyFinal)&&famIdx<0){famIdx=hl;hdr.push('Family Code');addFam=true;}
+  hdr=hdr.concat(['Suggested Family Code','Confidence','Basis','Alternative 2','Alternative 3','Suggested Part Designation','Suggested Code Description','Analyst Decision','Final Family Code']);
+  var byI={};
+  S.results.forEach(function(r){byI[r.i]=r;});
+  var lines=[hdr.map(csvq).join(',')];
+  inp.rows.forEach(function(row,i){
+    var out=[],j;
+    for(j=0;j<hl;j++)out.push(row.raw[j]==null?'':row.raw[j]);
+    if(addFam)out.push('');
+    var r=byI[i],ex=['','','','','','','','',''];
+    if(r){
+      var n=r.top.length,fin=finalOf(r),dec='Pending';
+      if(r.fin)dec=r.st===0?(r.bulk?'Approved - suggested (bulk approve)':'Approved - suggested'):'Approved - alternative '+(r.st+1);
+      else if(r.st>=n)dec=n?(r.man?'Rejected all - manual code':'Rejected all - code not entered'):(r.man?'Manual code (no suggestion)':'Pending');
+      else if(r.st>0)dec='Pending - '+r.st+' rejected';
+      if(!row.fam&&famIdx>=0){
+        if(fin)out[famIdx]=fin;
+        else if(r.st===0&&fillMin>0&&r.sug&&r.conf>=fillMin){out[famIdx]=r.sug;dec='Pending - auto-filled by confidence';}
+      }
+      ex=[
+        r.sug?(r.conf<30?r.sug+' - '+REVIEW_TXT:r.sug):REVIEW_TXT,
+        r.sug?r.conf+'%':'',
+        r.why,r.alt2,r.alt3,r.des,
+        r.sug?(S.hist.codeDesc.get(r.sug)||''):'',
+        dec,fin
+      ];
+    }
+    lines.push(out.concat(ex).map(csvq).join(','));
+  });
+  var blob=new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=(S.inName||'Output')+'_with_suggestions.csv';
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+}
+
+/* ================= file handling ================= */
+async function handleFile(file,kind){
+  if(!file)return;
+  var ep=S.epoch,isHist=(kind==='hist'),spec=isHist?HIST_SPEC:IN_SPEC;
+  gError('');
+  setBar(kind,2);
+  setStatus(kind,'Reading '+file.name+' ...','busy');
+  try{
+    var t=await loadTable(file,spec,function(p){if(ep===S.epoch)setBar(kind,5+p*55);});
+    if(ep!==S.epoch)return;
+    if(isHist){
+      setStatus(kind,'Cleaning and learning from history ...','busy');
+      var H=await learn(t,function(p){if(ep===S.epoch)setBar(kind,60+p*40);});
+      if(ep!==S.epoch)return;
+      if(!H.n)throw new Error('No usable rows found: every row is missing a Family Code or a Description.');
+      S.hist=H;
+      $('codeList').innerHTML=Array.from(H.codes.keys()).sort().map(function(c){return '<option value="'+esc(c)+'">';}).join('');
+      var cl=H.cleaned,notes=[];
+      if(cl.desc)notes.push(cl.desc.toLocaleString()+' descriptions cleaned');
+      if(cl.fam)notes.push(cl.fam.toLocaleString()+' family codes tidied');
+      if(cl.dups)notes.push(cl.dups.toLocaleString()+' duplicate rows removed');
+      if(cl.noDesc)notes.push(cl.noDesc.toLocaleString()+' rows without a description ignored');
+      setStatus(kind,'\u2714 '+H.n.toLocaleString()+' history rows learned ('+H.codes.size+' family codes)'+
+        (H.skipped?'; '+H.skipped.toLocaleString()+' rows without a Family Code ignored':'')+
+        (notes.length?'. Data cleaning: '+notes.join(', '):'. Data cleaning: nothing needed fixing'),'ok');
+    }else{
+      var m=t.map,hl=t.headers.length,rows=[];
+      t.data.forEach(function(r){
+        var mat=cellv(r,m.mat),desc=cleanText(cellv(r,m.desc)),fam=cellv(r,m.fam),grp=cellv(r,m.grp);
+        if(!mat&&!desc&&!fam)return;
+        var raw=[],j;
+        for(j=0;j<hl;j++)raw.push(r[j]==null?'':r[j]);
+        rows.push({mat:mat,desc:desc,fam:fam,grp:grp,raw:raw});
+      });
+      if(!rows.length)throw new Error('No data rows found in the file.');
+      S.input={headers:t.headers,map:m,rows:rows};
+      S.inName=file.name.replace(/\.[^.]+$/,'');
+      setStatus(kind,'\u2714 '+rows.length.toLocaleString()+' materials loaded'+(t.sheet?' (sheet: '+t.sheet+')':''),'ok');
+    }
+    setBar(kind,100);
+    if(S.hist&&S.input)run();
+    else{S.results=null;render();}
+  }catch(e){
+    if(ep!==S.epoch)return;
+    setBar(kind,0);
+    setStatus(kind,'Failed to load','err');
+    gError((isHist?'Historical data: ':'Materials file: ')+(e&&e.message?e.message:e));
+    if(isHist)S.hist=null;else S.input=null;
+    S.results=null;
+    render();
+  }
+}
+
+/* ================= manual entry ================= */
+function clearManualBoxes(){
+  document.querySelectorAll('.m-mat,.m-desc,.m-grp').forEach(function(el){el.value='';});
+}
+function setMode(m){
+  S.mode=m;
+  $('mode-file').style.display=(m==='file')?'block':'none';
+  $('mode-manual').style.display=(m==='manual')?'block':'none';
+  $('tab-file').classList.toggle('on',m==='file');
+  $('tab-manual').classList.toggle('on',m==='manual');
+  S.runId++;S.input=null;S.results=null;
+  $('file-in').value='';
+  setBar('in',0);
+  setStatus('in',m==='file'?'No file selected':'Enter up to 5 parts, then click "Get suggestions"','');
+  gError('');
+  render();
+}
+function runManual(){
+  var mats=document.querySelectorAll('.m-mat'),descs=document.querySelectorAll('.m-desc'),grps=document.querySelectorAll('.m-grp'),rows=[],i;
+  for(i=0;i<mats.length;i++){
+    var m=txt(mats[i].value),d=cleanText(descs[i].value),gp=txt(grps[i].value).toUpperCase();
+    if(!m&&!d&&!gp)continue;
+    if(!d){gError('Row '+(i+1)+': please enter a part description. Matching uses the description only.');return;}
+    rows.push({mat:m,desc:d,fam:'',grp:gp,raw:[m,d,'',gp]});
+  }
+  if(!rows.length){gError('Enter at least one part description.');return;}
+  gError('');
+  S.input={headers:['Material','Material description','Family Code','Material pricing grp'],map:{mat:0,desc:1,fam:2,grp:3},rows:rows};
+  S.inName='Manual_entries';
+  setStatus('in','\u2714 '+rows.length+' part'+(rows.length>1?'s':'')+' entered','ok');
+  if(S.hist)run();
+  else{S.results=null;render();}
+}
+function clearManual(){
+  clearManualBoxes();
+  S.runId++;S.input=null;S.results=null;
+  setStatus('in','Enter up to 5 parts, then click "Get suggestions"','');
+  gError('');
+  render();
+}
+
+/* ================= events ================= */
+$('file-hist').addEventListener('change',function(){handleFile(this.files[0],'hist');});
+$('file-in').addEventListener('change',function(){handleFile(this.files[0],'in');});
+[['drop-hist','hist'],['drop-in','in']].forEach(function(p){
+  var el=$(p[0]);
+  el.addEventListener('dragover',function(e){e.preventDefault();el.classList.add('over');});
+  el.addEventListener('dragleave',function(){el.classList.remove('over');});
+  el.addEventListener('drop',function(e){
+    e.preventDefault();el.classList.remove('over');
+    if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0])handleFile(e.dataTransfer.files[0],p[1]);
+  });
+});
+document.querySelectorAll('.tab').forEach(function(b){
+  b.addEventListener('click',function(){
+    var m=b.getAttribute('data-m');
+    if(m!==S.mode)setMode(m);
+  });
+});
+$('btnManual').addEventListener('click',runManual);
+$('btnManualClear').addEventListener('click',clearManual);
+document.querySelectorAll('.m-mat,.m-desc,.m-grp').forEach(function(el){
+  el.addEventListener('keydown',function(e){if(e.key==='Enter')runManual();});
+});
+document.querySelectorAll('.chip').forEach(function(c){
+  c.addEventListener('click',function(){
+    S.filter=c.getAttribute('data-f');S.shown=200;
+    document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c);});
+    renderRows();
+  });
+});
+$('q').addEventListener('input',function(){S.q=this.value.trim();S.shown=200;renderRows();});
+$('tbody').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-act]');
+  if(b){reviewClick(b);return;}
+  if(e.target.closest('input[data-man]'))return;
+  var tr=e.target.closest('tr');
+  if(tr&&tr.hasAttribute('data-k'))openDrawer(parseInt(tr.getAttribute('data-k'),10));
+});
+$('tbody').addEventListener('input',function(e){
+  var inp=e.target.closest('input[data-man]');
+  if(!inp)return;
+  var r=S.results[parseInt(inp.getAttribute('data-man'),10)];
+  if(!r)return;
+  r.man=inp.value.replace(/\s+/g,' ').trim().toUpperCase();
+  inp.classList.toggle('bad',!r.man);
+  updateReviewSummary();
+});
+$('tbody').addEventListener('keydown',function(e){
+  if(e.key==='Enter'&&e.target.closest('input[data-man]'))e.target.blur();
+});
+$('btnExport').addEventListener('click',exportCsv);
+$('btnAcceptAll').addEventListener('click',acceptAll);
+$('btnUndoBulk').addEventListener('click',undoBulk);
+$('skipSplit').addEventListener('change',updateBulkInfo);
+$('reSuggest').addEventListener('change',function(){if(S.hist&&S.input)run();});
+$('defMpg').addEventListener('change',function(){if(S.hist&&S.input)run();});
+$('dclose').addEventListener('click',closeDrawer);
+$('scrim').addEventListener('click',closeDrawer);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('drawer').classList.contains('open'))closeDrawer();});
+
+/* ---------- refresh / reset ---------- */
+$('btnReset').addEventListener('click',function(){
+  S.epoch++;
+  S.runId++;
+  S.hist=null;S.input=null;S.results=null;
+  S.skippedFilled=0;S.filter='all';S.q='';S.shown=200;S.sel=-1;
+  S.inName='AssignFamilyCode';
+  ['hist','in'].forEach(function(k){
+    $('file-'+k).value='';
+    setBar(k,0);
+    setStatus(k,'No file selected','');
+  });
+  $('reSuggest').checked=false;
+  $('skipSplit').checked=true;
+  $('defMpg').value='';
+  $('fillMin').value='0';
+  $('q').value='';
+  document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c.getAttribute('data-f')==='all');});
+  $('tiles').innerHTML='';
+  $('tbody').innerHTML='';
+  $('rvsum').textContent='';
+  $('bulkInfo').textContent='';
+  $('codeList').innerHTML='';
+  $('drawer').classList.remove('open');
+  $('scrim').style.display='none';
+  gError('');
+  clearManualBoxes();
+  setMode('file');
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+render();
+})();
+</script>
+
+</body></html>
